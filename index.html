@@ -10,48 +10,45 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      color: white;
+      background: #071526;
+      color: #f5f2e8;
       line-height: 1.7;
-      background: linear-gradient(135deg, #18002c, #37005f, #ff2f92);
     }
 
     header {
       text-align: center;
       padding: 85px 20px;
-      background:
-        radial-gradient(circle at 20% 20%, #ffcf4a, transparent 20%),
-        radial-gradient(circle at 80% 10%, #00e5ff, transparent 18%),
-        linear-gradient(135deg, #e6007e, #6521b8, #ff7b00);
+      background: linear-gradient(135deg, #08294b, #0d4c7a);
+      border-bottom: 5px solid #d4af37;
     }
 
     h1 {
       margin: 0;
-      font-size: 46px;
-      text-shadow: 3px 3px #37005f;
+      color: #f6d365;
+      font-size: 45px;
     }
 
     nav {
       text-align: center;
       padding: 18px;
-      background: #210037;
-      border-bottom: 3px solid #ffcf4a;
+      background: #0a2139;
+      border-bottom: 1px solid #d4af37;
     }
 
     nav button {
       margin: 6px;
-      padding: 11px 16px;
-      border: 2px solid #ffcf4a;
+      padding: 10px 16px;
+      border: 1px solid #d4af37;
       border-radius: 20px;
-      background: #e6007e;
-      color: white;
+      background: transparent;
+      color: #f6d365;
       font-size: 16px;
-      font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      background: #ff7b00;
-      transform: scale(1.08);
+      background: #d4af37;
+      color: #071526;
     }
 
     .page {
@@ -59,22 +56,21 @@
       max-width: 950px;
       margin: 40px auto;
       padding: 35px;
-      background: #280044dd;
-      border: 2px solid #ff5ab2;
-      border-radius: 25px;
-      box-shadow: 0 0 25px #ff5ab2;
+      background: #102f4c;
+      border: 1px solid #d4af37;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px #00000066;
     }
 
     .active { display: block; }
 
     h2 {
-      color: #ffcf4a;
+      color: #f6d365;
       text-align: center;
-      font-size: 32px;
-      text-shadow: 2px 2px #e6007e;
+      font-size: 30px;
     }
 
-    h3 { color: #65f6ff; }
+    h3 { color: #f8df89; }
 
     .cartes {
       display: flex;
@@ -86,31 +82,25 @@
       flex: 1;
       min-width: 220px;
       padding: 22px;
-      background: linear-gradient(135deg, #5b128a, #e6007e);
-      border: 2px solid #ffcf4a;
-      border-radius: 18px;
-    }
-
-    .carte:hover {
-      transform: rotate(-1deg) scale(1.03);
-      background: linear-gradient(135deg, #e6007e, #ff7b00);
+      background: #16466e;
+      border-left: 4px solid #d4af37;
+      border-radius: 14px;
     }
 
     .liste {
       padding: 20px;
       margin: 18px 0;
-      background: #480076;
-      border-left: 6px solid #ffcf4a;
-      border-radius: 12px;
+      background: #0a2139;
+      border-left: 5px solid #d4af37;
+      border-radius: 10px;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      border-radius: 25px;
-      background: #ff7b00;
-      border: 2px solid #ffcf4a;
-      color: white;
+      border-radius: 12px;
+      background: #d4af37;
+      color: #071526;
       text-decoration: none;
       font-weight: bold;
     }
@@ -118,15 +108,16 @@
     footer {
       text-align: center;
       padding: 28px;
-      background: #210037;
-      border-top: 3px solid #ffcf4a;
+      background: #0a2139;
+      border-top: 2px solid #d4af37;
+      color: #f6d365;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Bienvenue sur mon portfolio ✨</h1>
+    <h1>Bienvenue sur mon portfolio</h1>
     <p>Élève en 1ère CIEL</p>
   </header>
 
@@ -139,7 +130,8 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>Bienvenue !</h2>
+      <h2>À propos de moi</h2>
+
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
         Ce portfolio présente mon parcours, mes compétences et mes expériences.
@@ -196,7 +188,7 @@
       <div class="liste">
         <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
         <p>Bénévolat : Association Madilo</p>
-        <p>Stage de seconde : Francas Asssociation </p>
+         <p>Stage de seconde  : Francas Association</p>
       </div>
 
       <h3>Langues</h3>
@@ -207,7 +199,7 @@
 
       <h3>Centres d'intérêt</h3>
       <div class="liste">
-        <p>Jeux vidéo, cinéma, Basket , YouTube, réseaux sociaux et lecture.</p>
+        <p>Jeux vidéo, cinéma, Basket, YouTube, réseaux sociaux et lecture.</p>
       </div>
     </section>
 
