@@ -2,58 +2,56 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Mon portfolio</title>
+  <title>Portfolio - Game Mode</title>
 
   <style>
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: "Courier New", monospace;
       color: white;
       line-height: 1.7;
-      background: linear-gradient(135deg, #04152b, #0b3156, #08294b);
+      background: #10021f;
     }
 
     header {
       text-align: center;
-      padding: 85px 20px;
-      background:
-        radial-gradient(circle at 20% 20%, #f6d365, transparent 20%),
-        radial-gradient(circle at 80% 10%, #5ee7ff, transparent 18%),
-        linear-gradient(135deg, #062d50, #0d5f8c, #d4af37);
+      padding: 75px 20px;
+      background: linear-gradient(135deg, #26004a, #11115f, #f600a8);
+      border-bottom: 6px solid #00f5ff;
     }
 
     h1 {
       margin: 0;
-      font-size: 46px;
-      color: #fff4c2;
-      text-shadow: 3px 3px #08294b;
+      font-size: 42px;
+      color: #fff000;
+      text-shadow: 4px 4px #f600a8;
     }
 
     nav {
       text-align: center;
       padding: 18px;
-      background: #061d35;
-      border-bottom: 3px solid #d4af37;
+      background: #080012;
+      border-bottom: 4px solid #f600a8;
     }
 
     nav button {
       margin: 6px;
-      padding: 11px 16px;
-      border: 2px solid #f6d365;
-      border-radius: 20px;
-      background: #0d5f8c;
-      color: white;
-      font-size: 16px;
+      padding: 12px 16px;
+      border: 3px solid #00f5ff;
+      background: #25115c;
+      color: #fff000;
+      font-family: "Courier New", monospace;
       font-weight: bold;
       cursor: pointer;
+      box-shadow: 4px 4px #f600a8;
     }
 
     nav button:hover {
-      background: #d4af37;
-      color: #061d35;
-      transform: scale(1.08);
+      background: #f600a8;
+      color: white;
+      transform: translate(-2px, -2px);
     }
 
     .page {
@@ -61,21 +59,20 @@
       max-width: 950px;
       margin: 40px auto;
       padding: 35px;
-      background: #08294bdd;
-      border: 2px solid #f6d365;
-      border-radius: 25px;
-      box-shadow: 0 0 25px #d4af37;
+      background: #1d0a39;
+      border: 4px solid #00f5ff;
+      box-shadow: 8px 8px #f600a8;
     }
 
     .active {
       display: block;
-      animation: slide 0.6s ease;
+      animation: levelUp 0.6s ease;
     }
 
-    @keyframes slide {
+    @keyframes levelUp {
       from {
         opacity: 0;
-        transform: translateX(80px);
+        transform: translateX(90px);
       }
 
       to {
@@ -85,13 +82,12 @@
     }
 
     h2 {
-      color: #f6d365;
+      color: #fff000;
       text-align: center;
-      font-size: 32px;
-      text-shadow: 2px 2px #0d5f8c;
+      text-shadow: 3px 3px #f600a8;
     }
 
-    h3 { color: #8eeeff; }
+    h3 { color: #00f5ff; }
 
     .cartes {
       display: flex;
@@ -102,62 +98,66 @@
     .carte {
       flex: 1;
       min-width: 220px;
-      padding: 22px;
-      background: linear-gradient(135deg, #0c4e78, #0d78a9);
-      border: 2px solid #f6d365;
-      border-radius: 18px;
-      transition: 0.3s;
+      padding: 20px;
+      background: #301068;
+      border: 3px solid #f600a8;
+      box-shadow: 5px 5px #080012;
     }
 
     .carte:hover {
-      transform: rotate(-1deg) scale(1.03);
-      background: linear-gradient(135deg, #0d78a9, #d4af37);
+      background: #46128d;
+      transform: scale(1.03);
     }
 
     .liste {
       padding: 20px;
       margin: 18px 0;
-      background: #0a3b61;
-      border-left: 6px solid #f6d365;
-      border-radius: 12px;
+      background: #17032d;
+      border-left: 6px solid #fff000;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      border-radius: 25px;
-      background: #d4af37;
-      border: 2px solid #fff4c2;
-      color: #061d35;
-      text-decoration: none;
+      background: #fff000;
+      border: 3px solid #00f5ff;
+      color: #120021;
       font-weight: bold;
+      text-decoration: none;
+      box-shadow: 5px 5px #f600a8;
+    }
+
+    .bouton:hover {
+      background: #f600a8;
+      color: white;
     }
 
     footer {
       text-align: center;
       padding: 28px;
-      background: #061d35;
-      border-top: 3px solid #f6d365;
+      background: #080012;
+      border-top: 4px solid #00f5ff;
+      color: #fff000;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Bienvenue sur mon portfolio ✨</h1>
-    <p>Élève en 1ère CIEL</p>
+    <h1>★ PORTFOLIO - GAME MODE ★</h1>
+    <p>LEVEL 1 : Élève en 1ère CIEL</p>
   </header>
 
   <nav>
-    <button onclick="afficher('accueil')">Accueil</button>
+    <button onclick="afficher('accueil')">START</button>
     <button onclick="afficher('cv')">CV</button>
-    <button onclick="afficher('lettre')">Lettre</button>
-    <button onclick="afficher('contact')">Contact</button>
+    <button onclick="afficher('lettre')">LETTRE</button>
+    <button onclick="afficher('contact')">CONTACT</button>
   </nav>
 
   <main>
     <section id="accueil" class="page active">
-      <h2>Bienvenue !</h2>
+      <h2>★ BIENVENUE JOUEUR ★</h2>
 
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
@@ -166,70 +166,68 @@
 
       <div class="cartes">
         <div class="carte">
-          <h3>Ma formation</h3>
+          <h3>LEVEL : FORMATION</h3>
           <p>Première CIEL : cybersécurité, informatique et réseaux, électronique.</p>
         </div>
 
         <div class="carte">
-          <h3>Mon objectif</h3>
+          <h3>MISSION</h3>
           <p>Rechercher un stage de bac professionnel CIEL.</p>
         </div>
       </div>
     </section>
 
     <section id="cv" class="page">
-      <h2>Mon CV</h2>
+      <h2>★ MON CV ★</h2>
 
-      <h3>Objectif professionnel</h3>
+      <h3>MISSION PRINCIPALE</h3>
       <div class="liste">
         <p>Recherche d'un stage de bac professionnel CIEL.</p>
       </div>
 
-      <h3>Compétences</h3>
+      <h3>COMPÉTENCES DÉBLOQUÉES</h3>
       <div class="cartes">
         <div class="carte">
-          <h3>Informatique</h3>
+          <h3>INFORMATIQUE</h3>
           <p>Utilisation des outils informatiques et découverte du développement web.</p>
         </div>
 
         <div class="carte">
-          <h3>Analyse</h3>
+          <h3>ANALYSE</h3>
           <p>Capacité à analyser une situation et à trouver des solutions.</p>
         </div>
 
         <div class="carte">
-          <h3>Organisation</h3>
+          <h3>ORGANISATION</h3>
           <p>Gestion du temps et travail en équipe.</p>
         </div>
       </div>
 
-      <h3>Diplômes et certifications</h3>
+      <h3>TROPHÉES</h3>
       <div class="liste">
         <p>ASSR 1 · ASSR 2 · Pix</p>
       </div>
 
-      <h3>Expériences</h3>
+      <h3>EXPÉRIENCES</h3>
       <div class="liste">
         <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
         <p>Bénévolat : Association Madilo</p>
-        <p>Stage de seconde : Association Francas</p>
       </div>
 
-      <h3>Langues et loisirs</h3>
+      <h3>LANGUES ET LOISIRS</h3>
       <div class="liste">
         <p>Français : langue maternelle · Anglais : débutant</p>
-        <p>Jeux vidéo, cinéma, Basket, YouTube, réseaux sociaux et lecture.</p>
+        <p>Jeux vidéo, cinéma, athlétisme, YouTube, réseaux sociaux et lecture.</p>
       </div>
     </section>
 
     <section id="lettre" class="page">
-      <h2>Lettre de motivation</h2>
+      <h2>★ LETTRE DE MOTIVATION ★</h2>
 
       <p>Madame, Monsieur,</p>
 
       <p>
-        Actuellement élève de première Bac professionnel CIEL
-        (Cybersécurité, Informatique et Réseaux, Électronique),
+        Actuellement élève de première Bac professionnel CIEL,
         je souhaite effectuer un stage d'observation en entreprise.
       </p>
 
@@ -249,28 +247,23 @@
       </p>
 
       <p>
-        Je vous remercie de l'intérêt porté à ma demande et reste disponible
-        pour un échange.
-      </p>
-
-      <p>
         Dans l'attente de votre réponse, veuillez agréer,
         Madame, Monsieur, mes salutations distinguées.
       </p>
     </section>
 
     <section id="contact" class="page">
-      <h2>Me contacter</h2>
-      <p>Vous pouvez m'écrire par e-mail :</p>
+      <h2>★ CONTACT ★</h2>
+      <p>CLIQUE SUR LE BOUTON POUR ENVOYER UN MESSAGE :</p>
 
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
-        Envoyer un e-mail
+        ENVOYER UN E-MAIL
       </a>
     </section>
   </main>
 
   <footer>
-    © 2026 — Mon portfolio
+    © 2026 — GAME OVER ? NON, CONTINUE !
   </footer>
 
   <script>
