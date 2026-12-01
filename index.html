@@ -11,39 +11,36 @@
       margin: 0;
       font-family: Arial, sans-serif;
       background: #eaf7ff;
-      color: #16324f;
+      color: #17324d;
+      line-height: 1.6;
     }
 
     header {
       text-align: center;
-      padding: 75px 20px;
+      padding: 80px 20px;
       color: white;
-      background: linear-gradient(135deg, #2196f3, #00bcd4);
+      background: linear-gradient(135deg, #1e88e5, #00bcd4);
     }
 
-    h1 {
-      font-size: 46px;
-      margin-bottom: 10px;
-    }
+    h1 { font-size: 46px; margin: 0; }
+    header p { font-size: 20px; }
 
     nav {
-      position: sticky;
-      top: 0;
       padding: 16px;
       text-align: center;
-      background: #ffffff;
+      background: white;
       box-shadow: 0 2px 12px #16324f22;
     }
 
     nav a {
       margin: 10px;
-      color: #1976d2;
+      color: #0277bd;
       text-decoration: none;
       font-weight: bold;
     }
 
     section {
-      max-width: 850px;
+      max-width: 900px;
       margin: 35px auto;
       padding: 30px;
       background: white;
@@ -72,7 +69,7 @@
     }
 
     .carte:hover {
-      transform: translateY(-8px);
+      transform: translateY(-7px);
       background: #b3e5fc;
     }
 
@@ -84,10 +81,6 @@
       color: white;
       text-decoration: none;
       font-weight: bold;
-    }
-
-    .bouton:hover {
-      background: #01579b;
     }
 
     footer {
@@ -102,12 +95,13 @@
 <body>
   <header>
     <h1>Bonjour, je suis Elidja</h1>
-    <p>Débutante en développement web</p>
+    <p>Élève en 1ère CIEL et débutante en développement web</p>
   </header>
 
   <nav>
     <a href="#apropos">À propos</a>
     <a href="#cv">CV</a>
+    <a href="#loisirs">Loisirs</a>
     <a href="#lettre">Lettre</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -115,8 +109,12 @@
   <section id="apropos">
     <h2>À propos de moi</h2>
     <p>
-      Je découvre le développement web et je crée mon premier portfolio.
-      Je suis curieuse et motivée pour apprendre.
+      Je m'appelle Elidja, j'ai 15 ans et je suis en première CIEL.
+      Je découvre le développement web et je réalise mon premier portfolio.
+    </p>
+    <p>
+      Je suis une personne curieuse, motivée et prête à apprendre de
+      nouvelles compétences dans l'informatique et le numérique.
     </p>
   </section>
 
@@ -125,41 +123,78 @@
 
     <div class="cartes">
       <div class="carte">
+        <h3>Formation</h3>
+        <p><b>Classe :</b> 1ère CIEL</p>
+        <p>Cybersécurité, informatique et réseaux, électronique.</p>
+      </div>
+
+      <div class="carte">
         <h3>Compétences</h3>
         <p>HTML</p>
         <p>CSS</p>
         <p>Informatique</p>
+        <p>Création de pages web</p>
       </div>
 
       <div class="carte">
         <h3>Objectif</h3>
-        <p>Apprendre à créer de beaux sites web.</p>
-      </div>
-
-      <div class="carte">
-        <h3>Projet</h3>
-        <p>Création de mon portfolio personnel.</p>
+        <p>Progresser en développement web et réaliser de nouveaux projets.</p>
       </div>
     </div>
   </section>
 
+  <section id="loisirs">
+    <h2>Mes loisirs</h2>
+
+    <div class="cartes">
+      <div class="carte">
+        <h3>🎮 Jouer</h3>
+        <p>J'aime jouer et découvrir de nouveaux jeux.</p>
+      </div>
+
+      <div class="carte">
+        <h3>🌆 Sortir</h3>
+        <p>J'aime sortir et passer du temps avec mes proches.</p>
+      </div>
+
+      <div class="carte">
+        <h3>🎬 Cinéma</h3>
+        <p>J'aime aller au cinéma et regarder des films.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Mes projets</h2>
+    <p><b>Portfolio personnel :</b> création de ce site internet avec HTML et CSS.</p>
+    <p>D'autres projets seront ajoutés prochainement.</p>
+  </section>
+
   <section id="lettre">
     <h2>Lettre de motivation</h2>
+
     <p>Madame, Monsieur,</p>
+
     <p>
-      Je suis motivée pour apprendre et développer mes compétences
-      en informatique et en création de sites web.
+      Actuellement élève en première CIEL, je souhaite développer
+      mes compétences dans le domaine de l'informatique et du numérique.
     </p>
+
     <p>
-      Curieuse, sérieuse et prête à apprendre, je souhaite réaliser
-      de nouveaux projets et acquérir de l’expérience.
+      Curieuse, sérieuse et motivée, j'apprends à créer des sites web.
+      Je souhaite découvrir de nouvelles expériences et participer
+      à des projets qui me permettront de progresser.
     </p>
-    <p>Cordialement,<br>Elidja</p>
+
+    <p>Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.</p>
+
+    <p>Elidja</p>
   </section>
 
   <section id="contact">
     <h2>Me contacter</h2>
-    <p>Vous pouvez m’écrire par e-mail :</p>
+    <p>Vous pouvez m'écrire par e-mail :</p>
+
     <a class="bouton" href="mailto:elidjacote7@gmail.com">
       Envoyer un e-mail
     </a>
@@ -170,3 +205,7 @@
   </footer>
 </body>
 </html>
+
+
+
+
