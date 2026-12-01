@@ -10,45 +10,45 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      color: white;
+      color: #262626;
       line-height: 1.7;
-      background: #121212;
+      background: #fafafa;
     }
 
     header {
-      padding: 70px 20px;
+      padding: 75px 20px;
       text-align: center;
-      background: linear-gradient(135deg, #1ed760, #14532d);
+      color: white;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
     }
 
     h1 {
       margin: 0;
       font-size: 45px;
-      color: #ffffff;
     }
 
     nav {
-      padding: 18px;
+      padding: 16px;
       text-align: center;
-      background: #000000;
+      background: white;
+      border-bottom: 1px solid #dbdbdb;
     }
 
     nav button {
       margin: 6px;
-      padding: 11px 18px;
+      padding: 10px 18px;
       border: 0;
-      border-radius: 25px;
-      background: #282828;
-      color: white;
+      border-radius: 22px;
+      background: #f2f2f2;
+      color: #833ab4;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      background: #1ed760;
-      color: black;
-      transform: scale(1.05);
+      color: white;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
     }
 
     .page {
@@ -56,16 +56,18 @@
       max-width: 950px;
       margin: 40px auto;
       padding: 35px;
-      background: #181818;
-      border-radius: 18px;
+      background: white;
+      border: 1px solid #dbdbdb;
+      border-radius: 16px;
+      box-shadow: 0 5px 15px #00000011;
     }
 
     .active {
       display: block;
-      animation: slide 0.5s ease;
+      animation: publication 0.5s ease;
     }
 
-    @keyframes slide {
+    @keyframes publication {
       from {
         opacity: 0;
         transform: translateY(30px);
@@ -78,12 +80,12 @@
     }
 
     h2 {
-      color: #1ed760;
       text-align: center;
+      color: #833ab4;
       font-size: 30px;
     }
 
-    h3 { color: white; }
+    h3 { color: #fd1d1d; }
 
     .cartes {
       display: flex;
@@ -95,21 +97,23 @@
       flex: 1;
       min-width: 220px;
       padding: 22px;
-      background: #282828;
       border-radius: 14px;
+      color: #262626;
+      background: #fff5f8;
+      border: 1px solid #fcb045;
       transition: 0.3s;
     }
 
     .carte:hover {
-      background: #3a3a3a;
       transform: translateY(-6px);
+      background: #ffe4ed;
     }
 
     .liste {
       padding: 20px;
       margin: 18px 0;
-      background: #282828;
-      border-left: 5px solid #1ed760;
+      background: #fff5f8;
+      border-left: 5px solid #fd1d1d;
       border-radius: 8px;
     }
 
@@ -117,22 +121,17 @@
       display: inline-block;
       padding: 14px 24px;
       border-radius: 25px;
-      background: #1ed760;
-      color: black;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      color: white;
       text-decoration: none;
       font-weight: bold;
-    }
-
-    .bouton:hover {
-      background: #61f28c;
-      transform: scale(1.05);
     }
 
     footer {
       text-align: center;
       padding: 28px;
-      color: #b3b3b3;
-      background: #000000;
+      color: white;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
     }
   </style>
 </head>
