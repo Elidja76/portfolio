@@ -1,46 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
+  <meta charset="UTF-8">
   <title>Portfolio Elidja</title>
+
   <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #10111a;
-      color: white;
-      text-align: center;
+      background: #f5f3ff;
+      color: #24213b;
     }
 
     header {
-      padding: 60px 20px;
-      background: linear-gradient(135deg, #7c3aed, #ec4899);
+      text-align: center;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #6d28d9, #db2777);
+      color: white;
+    }
+
+    h1 { font-size: 45px; margin-bottom: 10px; }
+
+    nav {
+      background: #24213b;
+      text-align: center;
+      padding: 16px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 12px;
     }
 
     section {
       max-width: 800px;
       margin: 35px auto;
       padding: 30px;
-      background: #1d2030;
-      border-radius: 20px;
-      text-align: left;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px #00000018;
     }
 
-    h1, h2 { text-align: center; }
-    h2 { color: #f472b6; }
+    h2 { color: #7c3aed; }
+
+    .cartes {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .carte {
+      flex: 1;
+      min-width: 180px;
+      background: #f3e8ff;
+      padding: 20px;
+      border-radius: 14px;
+    }
 
     .bouton {
       display: inline-block;
-      margin: 10px;
-      padding: 14px 22px;
-      border-radius: 10px;
+      padding: 13px 20px;
+      background: #7c3aed;
       color: white;
       text-decoration: none;
-      background: #7c3aed;
+      border-radius: 10px;
     }
 
     footer {
+      text-align: center;
       padding: 25px;
-      background: #171827;
+      background: #24213b;
+      color: white;
     }
   </style>
 </head>
@@ -48,18 +79,50 @@
 <body>
   <header>
     <h1>Bonjour, je suis Elidja</h1>
-    <p>Débutante en développement web ✨</p>
+    <p>Débutante en développement web</p>
   </header>
 
-  <section>
-    <h2>Mon CV</h2>
-    <p><b>Nom :</b> Elidja</p>
-    <p><b>Compétences :</b> HTML, CSS, informatique</p>
-    <p><b>Objectif :</b> Apprendre le développement web et créer de beaux sites.</p>
+  <nav>
+    <a href="#apropos">À propos</a>
+    <a href="#cv">CV</a>
+    <a href="#lettre">Lettre</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="apropos">
+    <h2>À propos de moi</h2>
+    <p>
+      Je découvre le développement web et je crée mon premier portfolio.
+      Je suis curieuse et motivée pour apprendre.
+    </p>
   </section>
 
-  <section>
+  <section id="cv">
+    <h2>Mon CV</h2>
+
+    <div class="cartes">
+      <div class="carte">
+        <h3>Compétences</h3>
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>Informatique</p>
+      </div>
+
+      <div class="carte">
+        <h3>Objectif</h3>
+        <p>Apprendre à créer de beaux sites web et développer mes compétences.</p>
+      </div>
+
+      <div class="carte">
+        <h3>Expérience</h3>
+        <p>Premier projet : création de ce portfolio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lettre">
     <h2>Lettre de motivation</h2>
+
     <p>Madame, Monsieur,</p>
 
     <p>
@@ -68,19 +131,24 @@
     </p>
 
     <p>
-      Sérieuse, curieuse et prête à apprendre, je souhaite acquérir
-      de l’expérience grâce à de nouveaux projets.
+      Curieuse, sérieuse et prête à apprendre, je souhaite réaliser
+      de nouveaux projets et acquérir de l’expérience.
     </p>
 
     <p>Cordialement,<br>Elidja</p>
   </section>
 
-  <section style="text-align:center">
-    <h2>Contact</h2>
-    <a class="bouton" href="mailto:tonemail@example.com">M’écrire</a>
-    <a class="bouton" href="https://github.com/Elidja76">Mon GitHub</a>
+  <section id="contact">
+    <h2>Me contacter</h2>
+    <p>Vous pouvez m’écrire par e-mail :</p>
+
+    <a class="bouton" href="mailto:elidjacote7@gmail.com">
+      Envoyer un e-mail
+    </a>
   </section>
 
-  <footer>© 2026 Elidja — Mon portfolio</footer>
+  <footer>
+    © 2026 Elidja — Mon portfolio
+  </footer>
 </body>
 </html>
