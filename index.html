@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Mon cahier portfolio</title>
+  <title>Mon portfolio</title>
 
   <style>
     * { box-sizing: border-box; }
@@ -10,92 +10,80 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      color: #172a45;
-      line-height: 1.8;
-      background-color: #e8edf2;
+      color: white;
+      line-height: 1.7;
+      background: #121212;
     }
 
     header {
+      padding: 70px 20px;
       text-align: center;
-      padding: 55px 20px;
-      color: #172a45;
-      background: #fffef7;
-      border-bottom: 5px solid #d74343;
+      background: linear-gradient(135deg, #1ed760, #14532d);
     }
 
     h1 {
       margin: 0;
-      font-size: 42px;
-      color: #1d5ca5;
+      font-size: 45px;
+      color: #ffffff;
     }
 
     nav {
+      padding: 18px;
       text-align: center;
-      padding: 15px;
-      background: #1d5ca5;
+      background: #000000;
     }
 
     nav button {
-      margin: 5px;
-      padding: 10px 15px;
-      border: 2px solid white;
-      border-radius: 8px;
-      background: #f5d35f;
-      color: #172a45;
+      margin: 6px;
+      padding: 11px 18px;
+      border: 0;
+      border-radius: 25px;
+      background: #282828;
+      color: white;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      background: #d74343;
-      color: white;
-      transform: rotate(-2deg);
+      background: #1ed760;
+      color: black;
+      transform: scale(1.05);
     }
 
     .page {
       display: none;
-      max-width: 900px;
-      min-height: 600px;
-      margin: 35px auto;
-      padding: 40px 45px 40px 95px;
-      background:
-        linear-gradient(to right, transparent 78px, #e05b5b 79px, #e05b5b 82px, transparent 83px),
-        repeating-linear-gradient(to bottom, #fffef7 0px, #fffef7 32px, #b8d7f0 33px, #fffef7 34px);
-      box-shadow: 0 5px 18px #172a4544;
-      border-radius: 5px;
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 35px;
+      background: #181818;
+      border-radius: 18px;
     }
 
     .active {
       display: block;
-      animation: feuille 0.6s ease;
+      animation: slide 0.5s ease;
     }
 
-    @keyframes feuille {
+    @keyframes slide {
       from {
         opacity: 0;
-        transform: translateX(80px) rotate(2deg);
+        transform: translateY(30px);
       }
 
       to {
         opacity: 1;
-        transform: translateX(0) rotate(0);
+        transform: translateY(0);
       }
     }
 
     h2 {
-      color: #d74343;
+      color: #1ed760;
       text-align: center;
       font-size: 30px;
-      background: #fffef7;
     }
 
-    h3 {
-      color: #1d5ca5;
-      background: #fffef7;
-    }
-
-    p { background: #fffef7aa; }
+    h3 { color: white; }
 
     .cartes {
       display: flex;
@@ -105,42 +93,53 @@
 
     .carte {
       flex: 1;
-      min-width: 210px;
-      padding: 16px;
-      background: #fff4bd;
-      border: 2px dashed #1d5ca5;
-      border-radius: 8px;
+      min-width: 220px;
+      padding: 22px;
+      background: #282828;
+      border-radius: 14px;
+      transition: 0.3s;
+    }
+
+    .carte:hover {
+      background: #3a3a3a;
+      transform: translateY(-6px);
     }
 
     .liste {
-      padding: 16px;
+      padding: 20px;
       margin: 18px 0;
-      background: #e9f5ff;
-      border-left: 5px solid #d74343;
+      background: #282828;
+      border-left: 5px solid #1ed760;
+      border-radius: 8px;
     }
 
     .bouton {
       display: inline-block;
-      padding: 14px 22px;
-      background: #d74343;
-      color: white;
+      padding: 14px 24px;
+      border-radius: 25px;
+      background: #1ed760;
+      color: black;
       text-decoration: none;
       font-weight: bold;
-      border-radius: 8px;
+    }
+
+    .bouton:hover {
+      background: #61f28c;
+      transform: scale(1.05);
     }
 
     footer {
       text-align: center;
-      padding: 25px;
-      color: white;
-      background: #1d5ca5;
+      padding: 28px;
+      color: #b3b3b3;
+      background: #000000;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Mon cahier portfolio</h1>
+    <h1>Mon Portfolio</h1>
     <p>Élève en 1ère CIEL</p>
   </header>
 
@@ -153,7 +152,7 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>Bienvenue dans mon cahier</h2>
+      <h2>Bienvenue</h2>
 
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
@@ -249,8 +248,7 @@
     </section>
 
     <section id="contact" class="page">
-      <h2>Contact</h2>
-
+      <h2>Me contacter</h2>
       <p>Vous pouvez m'écrire par e-mail :</p>
 
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
@@ -260,7 +258,7 @@
   </main>
 
   <footer>
-    © 2026 — Mon cahier portfolio
+    © 2026 — Mon portfolio
   </footer>
 
   <script>
