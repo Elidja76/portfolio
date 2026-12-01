@@ -10,82 +10,84 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      color: #262626;
+      color: #ffffff;
+      background: #141414;
       line-height: 1.7;
-      background: #fafafa;
     }
 
     header {
-      padding: 75px 20px;
+      padding: 90px 20px;
       text-align: center;
-      color: white;
-      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      background:
+        linear-gradient(#00000055, #141414),
+        linear-gradient(135deg, #9b0000, #260000, #000000);
     }
 
     h1 {
       margin: 0;
-      font-size: 45px;
+      font-size: 48px;
+      color: #e50914;
+      text-shadow: 2px 2px #000000;
     }
 
     nav {
       padding: 16px;
       text-align: center;
-      background: white;
-      border-bottom: 1px solid #dbdbdb;
+      background: #000000;
+      border-bottom: 2px solid #e50914;
     }
 
     nav button {
       margin: 6px;
       padding: 10px 18px;
       border: 0;
-      border-radius: 22px;
-      background: #f2f2f2;
-      color: #833ab4;
+      border-radius: 6px;
+      background: #2b2b2b;
+      color: white;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      color: white;
-      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      background: #e50914;
+      transform: scale(1.05);
     }
 
     .page {
       display: none;
-      max-width: 950px;
+      max-width: 1000px;
       margin: 40px auto;
       padding: 35px;
-      background: white;
-      border: 1px solid #dbdbdb;
-      border-radius: 16px;
-      box-shadow: 0 5px 15px #00000011;
+      background: #1f1f1f;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px #00000099;
     }
 
     .active {
       display: block;
-      animation: publication 0.5s ease;
+      animation: film 0.5s ease;
     }
 
-    @keyframes publication {
+    @keyframes film {
       from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: scale(0.96);
       }
 
       to {
         opacity: 1;
-        transform: translateY(0);
+        transform: scale(1);
       }
     }
 
     h2 {
+      color: #e50914;
       text-align: center;
-      color: #833ab4;
-      font-size: 30px;
+      font-size: 32px;
     }
 
-    h3 { color: #fd1d1d; }
+    h3 { color: white; }
 
     .cartes {
       display: flex;
@@ -96,50 +98,53 @@
     .carte {
       flex: 1;
       min-width: 220px;
+      min-height: 190px;
       padding: 22px;
-      border-radius: 14px;
-      color: #262626;
-      background: #fff5f8;
-      border: 1px solid #fcb045;
+      background: linear-gradient(135deg, #343434, #1d1d1d);
+      border-left: 5px solid #e50914;
+      border-radius: 8px;
       transition: 0.3s;
     }
 
     .carte:hover {
-      transform: translateY(-6px);
-      background: #ffe4ed;
+      transform: scale(1.05);
+      background: #393939;
     }
 
     .liste {
       padding: 20px;
       margin: 18px 0;
-      background: #fff5f8;
-      border-left: 5px solid #fd1d1d;
-      border-radius: 8px;
+      background: #2b2b2b;
+      border-left: 5px solid #e50914;
+      border-radius: 6px;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 24px;
-      border-radius: 25px;
-      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      border-radius: 5px;
+      background: #e50914;
       color: white;
       text-decoration: none;
       font-weight: bold;
     }
 
+    .bouton:hover { background: #ff2630; }
+
     footer {
       text-align: center;
       padding: 28px;
-      color: white;
-      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      color: #999999;
+      background: #000000;
+      border-top: 2px solid #e50914;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Mon Portfolio</h1>
-    <p>Élève en 1ère CIEL</p>
+    <h1>MON PORTFOLIO</h1>
+    <p>La bande-annonce de mon parcours en 1ère CIEL</p>
   </header>
 
   <nav>
@@ -151,7 +156,7 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>Bienvenue</h2>
+      <h2>À l'affiche</h2>
 
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
@@ -160,117 +165,7 @@
 
       <div class="cartes">
         <div class="carte">
-          <h3>Ma formation</h3>
-          <p>Première CIEL : cybersécurité, informatique et réseaux, électronique.</p>
-        </div>
-
-        <div class="carte">
-          <h3>Mon objectif</h3>
-          <p>Rechercher un stage de bac professionnel CIEL.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="cv" class="page">
-      <h2>Mon CV</h2>
-
-      <h3>Objectif professionnel</h3>
-      <div class="liste">
-        <p>Recherche d'un stage de bac professionnel CIEL.</p>
-      </div>
-
-      <h3>Compétences</h3>
-      <div class="cartes">
-        <div class="carte">
-          <h3>Informatique</h3>
-          <p>Utilisation des outils informatiques et découverte du développement web.</p>
-        </div>
-
-        <div class="carte">
-          <h3>Analyse</h3>
-          <p>Capacité à analyser une situation et à trouver des solutions.</p>
-        </div>
-
-        <div class="carte">
-          <h3>Organisation</h3>
-          <p>Gestion du temps et travail en équipe.</p>
-        </div>
-      </div>
-
-      <h3>Diplômes et certifications</h3>
-      <div class="liste">
-        <p>ASSR 1 · ASSR 2 · Pix</p>
-      </div>
-
-      <h3>Expériences</h3>
-      <div class="liste">
-        <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
-        <p>Bénévolat : Association Madilo</p>
-      </div>
-
-      <h3>Langues et loisirs</h3>
-      <div class="liste">
-        <p>Français : langue maternelle · Anglais : débutant</p>
-        <p>Jeux vidéo, cinéma, athlétisme, YouTube, réseaux sociaux et lecture.</p>
-      </div>
-    </section>
-
-    <section id="lettre" class="page">
-      <h2>Lettre de motivation</h2>
-
-      <p>Madame, Monsieur,</p>
-
-      <p>
-        Actuellement élève de première Bac professionnel CIEL,
-        je souhaite effectuer un stage d'observation en entreprise.
-      </p>
-
-      <p>
-        Cette expérience me permettra de découvrir le monde professionnel
-        et de mieux connaître les métiers de l'informatique.
-      </p>
-
-      <p>
-        Intéressée par le domaine du numérique, je souhaite approfondir
-        mes connaissances et observer le fonctionnement d'une entreprise.
-      </p>
-
-      <p>
-        Sérieuse, ponctuelle et discrète, je suis motivée pour apprendre
-        et participer aux tâches qui pourront m'être confiées.
-      </p>
-
-      <p>
-        Dans l'attente de votre réponse, veuillez agréer,
-        Madame, Monsieur, mes salutations distinguées.
-      </p>
-    </section>
-
-    <section id="contact" class="page">
-      <h2>Me contacter</h2>
-      <p>Vous pouvez m'écrire par e-mail :</p>
-
-      <a class="bouton" href="mailto:elidjacote7@gmail.com">
-        Envoyer un e-mail
-      </a>
-    </section>
-  </main>
-
-  <footer>
-    © 2026 — Mon portfolio
-  </footer>
-
-  <script>
-    function afficher(page) {
-      let pages = document.querySelectorAll(".page");
-
-      for (let i = 0; i < pages.length; i++) {
-        pages[i].classList.remove("active");
-      }
-
-      document.getElementById(page).classList.add("active");
-    }
-  </script>
-</body>
-</html>
+          <h3>FORMATION</h3>
+          <p>Première CIEL : cybersécurité, informatique
+            
 
