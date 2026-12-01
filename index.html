@@ -12,42 +12,51 @@
       font-family: Arial, sans-serif;
       background: #0d0b14;
       color: #f5f0ff;
-      line-height: 1.6;
     }
 
     header {
       text-align: center;
-      padding: 80px 20px;
+      padding: 70px 20px;
       background: linear-gradient(135deg, #3b0764, #7e22ce);
     }
 
-    h1 { font-size: 46px; margin: 0; }
+    h1 { margin: 0; font-size: 42px; }
 
     nav {
-      padding: 16px;
       text-align: center;
+      padding: 18px;
       background: #17121f;
       border-bottom: 1px solid #7e22ce;
     }
 
-    nav a {
-      margin: 10px;
+    nav button {
+      margin: 6px;
+      padding: 10px 15px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
       color: #e9d5ff;
-      text-decoration: none;
-      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
     }
 
-    nav a:hover { color: #c084fc; }
+    nav button:hover {
+      background: #7e22ce;
+      color: white;
+    }
 
-    section {
+    .page {
+      display: none;
       max-width: 900px;
-      margin: 35px auto;
+      margin: 40px auto;
       padding: 30px;
       background: #1d1727;
       border: 1px solid #3b2454;
       border-radius: 20px;
       box-shadow: 0 10px 25px #00000055;
     }
+
+    .active { display: block; }
 
     h2 {
       color: #c084fc;
@@ -64,14 +73,13 @@
       flex: 1;
       min-width: 200px;
       padding: 22px;
-      border-radius: 16px;
       background: #2a1d3b;
-      transition: 0.3s;
+      border-radius: 16px;
     }
 
     .carte:hover {
-      transform: translateY(-7px);
       background: #3b2454;
+      transform: translateY(-5px);
     }
 
     .bouton {
@@ -83,8 +91,6 @@
       text-decoration: none;
       font-weight: bold;
     }
-
-    .bouton:hover { background: #a855f7; }
 
     footer {
       text-align: center;
@@ -98,94 +104,121 @@
 <body>
   <header>
     <h1>Bienvenue sur mon portfolio</h1>
-    <p>Élève en 1ère CIEL et débutante en développement web</p>
+    <p>Élève en 1ère CIEL</p>
   </header>
 
   <nav>
-    <a href="#apropos">À propos</a>
-    <a href="#cv">CV</a>
-    <a href="#loisirs">Loisirs</a>
-    <a href="#lettre">Lettre</a>
-    <a href="#contact">Contact</a>
+    <button onclick="afficher('accueil')">Accueil</button>
+    <button onclick="afficher('cv')">CV</button>
+    <button onclick="afficher('loisirs')">Loisirs</button>
+    <button onclick="afficher('lettre')">Lettre</button>
+    <button onclick="afficher('contact')">Contact</button>
   </nav>
 
-  <section id="apropos">
-    <h2>À propos de moi</h2>
-    <p>
-      Je suis élève en première CIEL. Je découvre le développement web
-      et je crée mon premier portfolio.
-    </p>
-  </section>
+  <main>
+    <section id="accueil" class="page active">
+      <h2>À propos de moi</h2>
+      <p>
+        Je suis élève en première CIEL. Je découvre le développement web
+        et je crée mon premier portfolio.
+      </p>
+      <p>
+        Je suis curieuse, motivée et je souhaite apprendre à créer
+        de beaux sites internet.
+      </p>
+    </section>
 
-  <section id="cv">
-    <h2>Mon CV</h2>
+    <section id="cv" class="page">
+      <h2>Mon CV</h2>
 
-    <div class="cartes">
-      <div class="carte">
-        <h3>Formation</h3>
-        <p>1ère CIEL</p>
+      <div class="cartes">
+        <div class="carte">
+          <h3>Formation</h3>
+          <p>1ère CIEL</p>
+          <p>Cybersécurité, informatique et réseaux, électronique.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Compétences</h3>
+          <p>HTML</p>
+          <p>CSS</p>
+          <p>Informatique</p>
+          <p>Création de pages web</p>
+        </div>
+
+        <div class="carte">
+          <h3>Objectif</h3>
+          <p>Progresser en développement web et réaliser de nouveaux projets.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="carte">
-        <h3>Compétences</h3>
-        <p>HTML, CSS et informatique.</p>
+    <section id="loisirs" class="page">
+      <h2>Mes loisirs</h2>
+
+      <div class="cartes">
+        <div class="carte">
+          <h3>🎮 Jouer</h3>
+          <p>J'aime jouer et découvrir de nouveaux jeux.</p>
+        </div>
+
+        <div class="carte">
+          <h3>🌆 Sortir</h3>
+          <p>J'aime sortir et passer du temps avec mes proches.</p>
+        </div>
+
+        <div class="carte">
+          <h3>🎬 Cinéma</h3>
+          <p>J'aime aller au cinéma et regarder des films.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="carte">
-        <h3>Objectif</h3>
-        <p>Créer de beaux sites web et progresser en informatique.</p>
-      </div>
-    </div>
-  </section>
+    <section id="lettre" class="page">
+      <h2>Lettre de motivation</h2>
 
-  <section id="loisirs">
-    <h2>Mes loisirs</h2>
+      <p>Madame, Monsieur,</p>
 
-    <div class="cartes">
-      <div class="carte">
-        <h3>🎮 Jouer</h3>
-        <p>J'aime découvrir de nouveaux jeux.</p>
-      </div>
+      <p>
+        Je suis élève en première CIEL et je souhaite développer
+        mes compétences en informatique et en création de sites web.
+      </p>
 
-      <div class="carte">
-        <h3>🌆 Sortir</h3>
-        <p>J'aime passer du temps avec mes proches.</p>
-      </div>
+      <p>
+        Curieuse, sérieuse et motivée, je souhaite réaliser de nouveaux
+        projets et acquérir de l'expérience.
+      </p>
 
-      <div class="carte">
-        <h3>🎬 Cinéma</h3>
-        <p>J'aime regarder des films au cinéma.</p>
-      </div>
-    </div>
-  </section>
+      <p>Cordialement.</p>
+    </section>
 
-  <section id="lettre">
-    <h2>Lettre de motivation</h2>
-    <p>Madame, Monsieur,</p>
-    <p>
-      Je suis motivée pour apprendre et développer mes compétences
-      en informatique et en création de sites web.
-    </p>
-    <p>
-      Curieuse et sérieuse, je souhaite réaliser de nouveaux projets
-      et acquérir de l'expérience.
-    </p>
-    <p>Cordialement.</p>
-  </section>
+    <section id="contact" class="page">
+      <h2>Me contacter</h2>
+      <p>Vous pouvez m'écrire par e-mail :</p>
 
-  <section id="contact">
-    <h2>Me contacter</h2>
-    <a class="bouton" href="mailto:elidjacote7@gmail.com">
-      Envoyer un e-mail
-    </a>
-  </section>
+      <a class="bouton" href="mailto:elidjacote7@gmail.com">
+        Envoyer un e-mail
+      </a>
+    </section>
+  </main>
 
   <footer>
     © 2026 — Mon portfolio
   </footer>
+
+  <script>
+    function afficher(page) {
+      let pages = document.querySelectorAll(".page");
+
+      for (let i = 0; i < pages.length; i++) {
+        pages[i].classList.remove("active");
+      }
+
+      document.getElementById(page).classList.add("active");
+    }
+  </script>
 </body>
 </html>
-
 
 
 
