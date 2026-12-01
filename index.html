@@ -3,37 +3,60 @@
 <head>
   <title>Portfolio Elidja</title>
   <style>
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      font-family: Arial;
+      font-family: Arial, sans-serif;
+      background: #10111a;
+      color: white;
       text-align: center;
-      background: #f3f0ff;
-      color: #25213b;
     }
 
     header {
-      background: #6c4df6;
-      color: white;
-      padding: 50px 20px;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #7c3aed, #ec4899);
     }
 
     img {
-      width: 180px;
-      height: 180px;
+      width: 150px;
+      height: 150px;
       object-fit: cover;
       border-radius: 50%;
       border: 5px solid white;
     }
 
+    h1 { font-size: 45px; margin-bottom: 10px; }
+    p { font-size: 18px; }
+
     section {
-      background: white;
-      margin: 30px auto;
-      padding: 25px;
-      max-width: 600px;
-      border-radius: 20px;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 20px;
     }
 
-    h1 { font-size: 40px; }
+    .cartes {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .carte {
+      width: 230px;
+      padding: 25px;
+      border-radius: 18px;
+      background: #1d2030;
+      box-shadow: 0 10px 25px #00000055;
+    }
+
+    .carte h3 { color: #f472b6; }
+
+    footer {
+      padding: 25px;
+      background: #171827;
+      color: #a9a9b5;
+    }
   </style>
 </head>
 
@@ -41,13 +64,33 @@
   <header>
     <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80">
     <h1>Bonjour, je suis Elidja</h1>
-    <p>Je débute en développement web.</p>
+    <p>Débutante en développement web ✨</p>
   </header>
 
   <section>
     <h2>Mon portfolio</h2>
-    <p>Bienvenue sur mon premier site internet !</p>
+    <p>Bienvenue sur mon premier site internet.</p>
+
+    <div class="cartes">
+      <div class="carte">
+        <h3>HTML</h3>
+        <p>Je crée des pages web.</p>
+      </div>
+
+      <div class="carte">
+        <h3>CSS</h3>
+        <p>J’apprends à créer de beaux designs.</p>
+      </div>
+
+      <div class="carte">
+        <h3>Mes projets</h3>
+        <p>Bientôt ici !</p>
+      </div>
+    </div>
   </section>
+
+  <footer>
+    © 2026 Elidja — Mon portfolio
+  </footer>
 </body>
 </html>
-
