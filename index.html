@@ -67,7 +67,22 @@
       box-shadow: 0 0 25px #d4af37;
     }
 
-    .active { display: block; }
+    .active {
+      display: block;
+      animation: slide 0.6s ease;
+    }
+
+    @keyframes slide {
+      from {
+        opacity: 0;
+        transform: translateX(80px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
 
     h2 {
       color: #f6d365;
@@ -143,7 +158,11 @@
   <main>
     <section id="accueil" class="page active">
       <h2>Bienvenue !</h2>
-      <p>Je suis élève en première CIEL et je découvre le développement web.</p>
+
+      <p>
+        Je suis élève en première CIEL et je découvre le développement web.
+        Ce portfolio présente mon parcours, mes compétences et mes expériences.
+      </p>
 
       <div class="cartes">
         <div class="carte">
@@ -193,7 +212,9 @@
       <div class="liste">
         <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
         <p>Bénévolat : Association Madilo</p>
-        <p>Stage de seconde : Association Francas</p>
+        <p>Stage de seconde : Association Francas
+        </p>
+      
       </div>
 
       <h3>Langues et loisirs</h3>
@@ -210,6 +231,8 @@
 
     <section id="contact" class="page">
       <h2>Me contacter</h2>
+      <p>Vous pouvez m'écrire par e-mail :</p>
+
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
         Envoyer un e-mail
       </a>
