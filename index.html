@@ -9,63 +9,66 @@
 
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      color: #f2f3f5;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1d1d1f;
       line-height: 1.7;
-      background: #313338;
+      background: #f5f5f7;
     }
 
     header {
-      padding: 70px 20px;
+      padding: 100px 20px;
       text-align: center;
-      background: linear-gradient(135deg, #5865f2, #3c45b5);
+      color: white;
+      background: linear-gradient(135deg, #1d1d1f, #434343);
     }
 
     h1 {
       margin: 0;
-      font-size: 45px;
+      font-size: 50px;
+      letter-spacing: -2px;
     }
 
+    header p { color: #d2d2d7; }
+
     nav {
-      padding: 18px;
+      padding: 15px;
       text-align: center;
-      background: #1e1f22;
-      border-bottom: 3px solid #5865f2;
+      background: #ffffffdd;
+      border-bottom: 1px solid #d2d2d7;
     }
 
     nav button {
-      margin: 6px;
-      padding: 11px 18px;
+      margin: 5px;
+      padding: 10px 17px;
       border: 0;
-      border-radius: 8px;
-      background: #383a40;
-      color: #f2f3f5;
+      border-radius: 20px;
+      background: transparent;
+      color: #0066cc;
       font-size: 16px;
-      font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      background: #5865f2;
-      transform: translateY(-2px);
+      color: white;
+      background: #0071e3;
     }
 
     .page {
       display: none;
       max-width: 950px;
-      margin: 40px auto;
-      padding: 35px;
-      background: #2b2d31;
-      border-radius: 12px;
-      box-shadow: 0 5px 20px #00000055;
+      margin: 45px auto;
+      padding: 45px;
+      background: white;
+      border-radius: 22px;
+      box-shadow: 0 8px 25px #0000000d;
     }
 
     .active {
       display: block;
-      animation: message 0.5s ease;
+      animation: apparaitre 0.5s ease;
     }
 
-    @keyframes message {
+    @keyframes apparaitre {
       from {
         opacity: 0;
         transform: translateY(25px);
@@ -78,12 +81,13 @@
     }
 
     h2 {
-      color: #aab4ff;
+      color: #1d1d1f;
       text-align: center;
-      font-size: 30px;
+      font-size: 34px;
+      letter-spacing: -1px;
     }
 
-    h3 { color: #ffffff; }
+    h3 { color: #0066cc; }
 
     .cartes {
       display: flex;
@@ -95,42 +99,41 @@
       flex: 1;
       min-width: 220px;
       padding: 22px;
-      background: #383a40;
-      border-left: 5px solid #5865f2;
-      border-radius: 8px;
+      background: #f5f5f7;
+      border-radius: 18px;
       transition: 0.3s;
     }
 
     .carte:hover {
-      background: #454750;
+      background: #e8e8ed;
       transform: translateY(-5px);
     }
 
     .liste {
-      padding: 20px;
+      padding: 22px;
       margin: 18px 0;
-      background: #383a40;
-      border-left: 5px solid #aab4ff;
-      border-radius: 8px;
+      background: #f5f5f7;
+      border-radius: 15px;
     }
 
     .bouton {
       display: inline-block;
-      padding: 14px 24px;
-      border-radius: 8px;
-      background: #5865f2;
+      padding: 13px 22px;
+      border-radius: 22px;
+      background: #0071e3;
       color: white;
       text-decoration: none;
       font-weight: bold;
     }
 
-    .bouton:hover { background: #7983f5; }
+    .bouton:hover { background: #0066cc; }
 
     footer {
       text-align: center;
-      padding: 28px;
-      color: #b5bac1;
-      background: #1e1f22;
+      padding: 30px;
+      color: #6e6e73;
+      background: #ffffff;
+      border-top: 1px solid #d2d2d7;
     }
   </style>
 </head>
@@ -150,7 +153,7 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2># bienvenue</h2>
+      <h2>Bienvenue</h2>
 
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
@@ -167,11 +170,16 @@
           <h3>Mon objectif</h3>
           <p>Rechercher un stage de bac professionnel CIEL.</p>
         </div>
+
+        <div class="carte">
+          <h3>Mon projet</h3>
+          <p>Créer un portfolio pour présenter mon parcours et mes compétences.</p>
+        </div>
       </div>
     </section>
 
     <section id="cv" class="page">
-      <h2># mon-cv</h2>
+      <h2>Mon CV</h2>
 
       <h3>Objectif professionnel</h3>
       <div class="liste">
@@ -215,7 +223,7 @@
     </section>
 
     <section id="lettre" class="page">
-      <h2># lettre-de-motivation</h2>
+      <h2>Lettre de motivation</h2>
 
       <p>Madame, Monsieur,</p>
 
@@ -246,7 +254,7 @@
     </section>
 
     <section id="contact" class="page">
-      <h2># contact</h2>
+      <h2>Me contacter</h2>
       <p>Vous pouvez m'écrire par e-mail :</p>
 
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
@@ -271,6 +279,5 @@
     }
   </script>
 </body>
-</html>
-            
+</html>    
 
