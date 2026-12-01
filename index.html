@@ -2,102 +2,100 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Le Portfolio scolaire</title>
+  <title>Mon cahier portfolio</title>
 
   <style>
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      font-family: Georgia, serif;
+      font-family: Arial, sans-serif;
       color: #172a45;
-      background: #e8edf2;
-      line-height: 1.7;
+      line-height: 1.8;
+      background-color: #e8edf2;
     }
 
     header {
       text-align: center;
-      padding: 45px 20px;
-      color: white;
-      background: #163b65;
-      border-bottom: 7px solid #d64545;
+      padding: 55px 20px;
+      color: #172a45;
+      background: #fffef7;
+      border-bottom: 5px solid #d74343;
     }
 
     h1 {
       margin: 0;
-      font-size: 45px;
-      letter-spacing: 2px;
+      font-size: 42px;
+      color: #1d5ca5;
     }
-
-    header p { margin-bottom: 0; }
 
     nav {
       text-align: center;
-      padding: 14px;
-      background: white;
-      border-bottom: 2px solid #c8d3df;
+      padding: 15px;
+      background: #1d5ca5;
     }
 
     nav button {
       margin: 5px;
-      padding: 10px 16px;
-      border: 0;
-      background: transparent;
-      color: #163b65;
-      font-family: Georgia, serif;
+      padding: 10px 15px;
+      border: 2px solid white;
+      border-radius: 8px;
+      background: #f5d35f;
+      color: #172a45;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      color: #d64545;
-      text-decoration: underline;
+      background: #d74343;
+      color: white;
+      transform: rotate(-2deg);
     }
 
     .page {
       display: none;
-      max-width: 1000px;
+      max-width: 900px;
+      min-height: 600px;
       margin: 35px auto;
-      padding: 35px;
-      color: #172a45;
-      background: white;
-      border-top: 8px solid #163b65;
-      box-shadow: 0 4px 15px #172a4533;
+      padding: 40px 45px 40px 95px;
+      background:
+        linear-gradient(to right, transparent 78px, #e05b5b 79px, #e05b5b 82px, transparent 83px),
+        repeating-linear-gradient(to bottom, #fffef7 0px, #fffef7 32px, #b8d7f0 33px, #fffef7 34px);
+      box-shadow: 0 5px 18px #172a4544;
+      border-radius: 5px;
     }
 
     .active {
       display: block;
-      animation: article 0.5s ease;
+      animation: feuille 0.6s ease;
     }
 
-    @keyframes article {
+    @keyframes feuille {
       from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translateX(80px) rotate(2deg);
       }
 
       to {
         opacity: 1;
-        transform: translateY(0);
+        transform: translateX(0) rotate(0);
       }
     }
 
     h2 {
-      color: #163b65;
+      color: #d74343;
       text-align: center;
-      font-size: 32px;
-      border-bottom: 3px solid #d64545;
-      padding-bottom: 10px;
+      font-size: 30px;
+      background: #fffef7;
     }
 
-    h3 { color: #d64545; }
-
-    .date {
-      text-align: center;
-      color: #657587;
-      font-style: italic;
+    h3 {
+      color: #1d5ca5;
+      background: #fffef7;
     }
+
+    p { background: #fffef7aa; }
 
     .cartes {
       display: flex;
@@ -107,44 +105,43 @@
 
     .carte {
       flex: 1;
-      min-width: 220px;
-      padding: 20px;
-      background: #f2f6fa;
-      border-left: 5px solid #d64545;
+      min-width: 210px;
+      padding: 16px;
+      background: #fff4bd;
+      border: 2px dashed #1d5ca5;
+      border-radius: 8px;
     }
 
     .liste {
-      padding: 18px;
+      padding: 16px;
       margin: 18px 0;
-      background: #f2f6fa;
-      border-left: 5px solid #163b65;
+      background: #e9f5ff;
+      border-left: 5px solid #d74343;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      background: #d64545;
+      background: #d74343;
       color: white;
       text-decoration: none;
       font-weight: bold;
+      border-radius: 8px;
     }
-
-    .bouton:hover { background: #163b65; }
 
     footer {
       text-align: center;
       padding: 25px;
       color: white;
-      background: #163b65;
-      border-top: 5px solid #d64545;
+      background: #1d5ca5;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>LE PORTFOLIO SCOLAIRE</h1>
-    <p>Édition spéciale · Parcours et projets</p>
+    <h1>Mon cahier portfolio</h1>
+    <p>Élève en 1ère CIEL</p>
   </header>
 
   <nav>
@@ -156,31 +153,22 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>À la une</h2>
-      <p class="date">Portfolio d'une élève en 1ère CIEL</p>
+      <h2>Bienvenue dans mon cahier</h2>
 
       <p>
-        Bienvenue sur mon portfolio scolaire. Ce site présente mon parcours,
-        mes compétences, mes expériences et mon objectif professionnel.
+        Je suis élève en première CIEL et je découvre le développement web.
+        Ce portfolio présente mon parcours, mes compétences et mes expériences.
       </p>
 
       <div class="cartes">
         <div class="carte">
           <h3>Ma formation</h3>
-          <p>
-            Je suis en première CIEL : cybersécurité, informatique et réseaux,
-            électronique.
-          </p>
+          <p>Première CIEL : cybersécurité, informatique et réseaux, électronique.</p>
         </div>
 
         <div class="carte">
           <h3>Mon objectif</h3>
-          <p>Je recherche un stage de bac professionnel CIEL.</p>
-        </div>
-
-        <div class="carte">
-          <h3>Mon projet</h3>
-          <p>La création de ce portfolio est un de mes premiers projets web.</p>
+          <p>Rechercher un stage de bac professionnel CIEL.</p>
         </div>
       </div>
     </section>
@@ -222,7 +210,7 @@
         <p>Bénévolat : Association Madilo</p>
       </div>
 
-      <h3>Langues et centres d'intérêt</h3>
+      <h3>Langues et loisirs</h3>
       <div class="liste">
         <p>Français : langue maternelle · Anglais : débutant</p>
         <p>Jeux vidéo, cinéma, athlétisme, YouTube, réseaux sociaux et lecture.</p>
@@ -262,18 +250,17 @@
 
     <section id="contact" class="page">
       <h2>Contact</h2>
-      <p class="date">Pour toute question, vous pouvez m'écrire.</p>
 
-      <p style="text-align:center">
-        <a class="bouton" href="mailto:elidjacote7@gmail.com">
-          Envoyer un e-mail
-        </a>
-      </p>
+      <p>Vous pouvez m'écrire par e-mail :</p>
+
+      <a class="bouton" href="mailto:elidjacote7@gmail.com">
+        Envoyer un e-mail
+      </a>
     </section>
   </main>
 
   <footer>
-    © 2026 — Portfolio scolaire
+    © 2026 — Mon cahier portfolio
   </footer>
 
   <script>
