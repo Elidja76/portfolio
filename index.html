@@ -12,15 +12,16 @@
       font-family: Arial, sans-serif;
       background: #0d0b14;
       color: #f5f0ff;
+      line-height: 1.7;
     }
 
     header {
       text-align: center;
-      padding: 70px 20px;
-      background: linear-gradient(135deg, #3b0764, #7e22ce);
+      padding: 85px 20px;
+      background: linear-gradient(135deg, #250044, #7e22ce);
     }
 
-    h1 { margin: 0; font-size: 42px; }
+    h1 { margin: 0; font-size: 45px; }
 
     nav {
       text-align: center;
@@ -47,9 +48,9 @@
 
     .page {
       display: none;
-      max-width: 900px;
+      max-width: 950px;
       margin: 40px auto;
-      padding: 30px;
+      padding: 35px;
       background: #1d1727;
       border: 1px solid #3b2454;
       border-radius: 20px;
@@ -61,7 +62,10 @@
     h2 {
       color: #c084fc;
       text-align: center;
+      font-size: 30px;
     }
+
+    h3 { color: #d8b4fe; }
 
     .cartes {
       display: flex;
@@ -71,15 +75,24 @@
 
     .carte {
       flex: 1;
-      min-width: 200px;
+      min-width: 220px;
       padding: 22px;
       background: #2a1d3b;
       border-radius: 16px;
+      transition: 0.3s;
     }
 
     .carte:hover {
       background: #3b2454;
       transform: translateY(-5px);
+    }
+
+    .liste {
+      padding: 20px;
+      border-left: 4px solid #a855f7;
+      background: #251a33;
+      border-radius: 10px;
+      margin: 18px 0;
     }
 
     .bouton {
@@ -104,7 +117,7 @@
 <body>
   <header>
     <h1>Bienvenue sur mon portfolio</h1>
-    <p>Élève en 1ère CIEL</p>
+    <p>Élève en 1ère CIEL · Découverte du développement web</p>
   </header>
 
   <nav>
@@ -118,59 +131,143 @@
   <main>
     <section id="accueil" class="page active">
       <h2>À propos de moi</h2>
+
       <p>
-        Je suis élève en première CIEL. Je découvre le développement web
-        et je crée mon premier portfolio.
+        Bienvenue sur mon portfolio. Ce site présente mon parcours,
+        mes compétences, mes centres d'intérêt et mon objectif professionnel.
       </p>
+
       <p>
-        Je suis curieuse, motivée et je souhaite apprendre à créer
-        de beaux sites internet.
+        Je suis élève en première CIEL. Je découvre progressivement
+        l'informatique, les réseaux, la cybersécurité et la création de sites web.
+        Ce portfolio est l'un de mes premiers projets personnels.
       </p>
+
+      <div class="cartes">
+        <div class="carte">
+          <h3>Ma formation</h3>
+          <p>Je suis en première CIEL, une filière tournée vers le numérique,
+          l'informatique, les réseaux et l'électronique.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Mon objectif</h3>
+          <p>Je souhaite progresser en développement web et apprendre à créer
+          des sites modernes, utiles et agréables à utiliser.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Mon portfolio</h3>
+          <p>Ce site est un projet qui me permet de m'entraîner avec HTML,
+          CSS et un peu de JavaScript.</p>
+        </div>
+      </div>
+
+      <h2>Ce que vous trouverez ici</h2>
+
+      <div class="liste">
+        <p>• Mon CV et ma formation</p>
+        <p>• Mes compétences actuelles</p>
+        <p>• Mes loisirs et centres d'intérêt</p>
+        <p>• Une lettre de motivation</p>
+        <p>• Un moyen de me contacter</p>
+      </div>
     </section>
 
     <section id="cv" class="page">
       <h2>Mon CV</h2>
 
+      <h3>Profil</h3>
+      <p>
+        Élève en première CIEL, motivée et curieuse. Je m'intéresse au monde
+        du numérique et je souhaite apprendre à développer mes compétences
+        dans l'informatique et la création de sites web.
+      </p>
+
+      <h3>Formation</h3>
+      <div class="liste">
+        <p><b>Classe :</b> Première CIEL</p>
+        <p>
+          CIEL signifie Cybersécurité, Informatique et réseaux, Électronique.
+          Cette formation permet de découvrir plusieurs domaines du numérique.
+        </p>
+      </div>
+
+      <h3>Compétences</h3>
+
       <div class="cartes">
         <div class="carte">
-          <h3>Formation</h3>
-          <p>1ère CIEL</p>
-          <p>Cybersécurité, informatique et réseaux, électronique.</p>
+          <h3>HTML</h3>
+          <p>Création de pages web avec des titres, textes, liens et boutons.</p>
         </div>
 
         <div class="carte">
-          <h3>Compétences</h3>
-          <p>HTML</p>
-          <p>CSS</p>
-          <p>Informatique</p>
-          <p>Création de pages web</p>
+          <h3>CSS</h3>
+          <p>Utilisation de couleurs, de cartes, de menus et de styles pour rendre un site plus beau.</p>
         </div>
 
         <div class="carte">
-          <h3>Objectif</h3>
-          <p>Progresser en développement web et réaliser de nouveaux projets.</p>
+          <h3>Informatique</h3>
+          <p>Découverte des outils numériques et des bases de l'informatique.</p>
         </div>
       </div>
+
+      <h3>Projet en cours</h3>
+      <div class="liste">
+        <p><b>Portfolio personnel :</b> création d'un site internet pour présenter mon parcours, mes compétences et mes centres d'intérêt.</p>
+        <p>Ce projet évoluera avec de nouvelles pages et de nouveaux travaux.</p>
+      </div>
+
+      <h3>Objectifs</h3>
+      <p>
+        Je souhaite continuer à apprendre le HTML, le CSS et le développement web.
+        Mon but est de créer des projets de plus en plus complets et de découvrir
+        les différents métiers du numérique.
+      </p>
     </section>
 
     <section id="loisirs" class="page">
       <h2>Mes loisirs</h2>
 
+      <p>
+        En dehors des cours et de l'informatique, j'aime profiter de mon temps
+        libre avec différentes activités.
+      </p>
+
       <div class="cartes">
         <div class="carte">
           <h3>🎮 Jouer</h3>
-          <p>J'aime jouer et découvrir de nouveaux jeux.</p>
+          <p>
+            J'aime jouer et découvrir de nouveaux jeux. C'est une activité
+            qui permet de se divertir, de relever des défis et parfois
+            de jouer avec d'autres personnes.
+          </p>
         </div>
 
         <div class="carte">
           <h3>🌆 Sortir</h3>
-          <p>J'aime sortir et passer du temps avec mes proches.</p>
+          <p>
+            J'aime sortir et passer du temps avec mes proches. Cela peut être
+            une promenade, une sortie en ville ou simplement un moment agréable
+            avec des amis ou la famille.
+          </p>
         </div>
 
         <div class="carte">
           <h3>🎬 Cinéma</h3>
-          <p>J'aime aller au cinéma et regarder des films.</p>
+          <p>
+            J'aime aller au cinéma et regarder des films. J'apprécie découvrir
+            de nouvelles histoires et partager ce moment avec d'autres personnes.
+          </p>
         </div>
+      </div>
+
+      <h2>Ce que ces loisirs m'apportent</h2>
+
+      <div class="liste">
+        <p>Les jeux développent la réflexion et permettent de se détendre.</p>
+        <p>Les sorties permettent de découvrir de nouveaux endroits et de passer du temps avec les autres.</p>
+        <p>Le cinéma permet de découvrir des univers, des histoires et des émotions différentes.</p>
       </div>
     </section>
 
@@ -180,13 +277,28 @@
       <p>Madame, Monsieur,</p>
 
       <p>
-        Je suis élève en première CIEL et je souhaite développer
-        mes compétences en informatique et en création de sites web.
+        Actuellement élève en première CIEL, je souhaite développer mes
+        compétences dans le domaine de l'informatique et du numérique.
+        Je m'intéresse particulièrement à la création de sites internet
+        et aux nouvelles technologies.
       </p>
 
       <p>
-        Curieuse, sérieuse et motivée, je souhaite réaliser de nouveaux
-        projets et acquérir de l'expérience.
+        Ma formation me permet de découvrir différents aspects du numérique,
+        notamment l'informatique, les réseaux et l'électronique. En parallèle,
+        je commence à apprendre le développement web grâce à la création
+        de mon portfolio personnel.
+      </p>
+
+      <p>
+        Curieuse, sérieuse et motivée, je suis prête à apprendre de nouvelles
+        compétences et à participer à des projets. Je souhaite progresser,
+        acquérir de l'expérience et mieux connaître les métiers liés au numérique.
+      </p>
+
+      <p>
+        Je vous remercie de l'attention portée à ma demande et je vous prie
+        d'agréer, Madame, Monsieur, mes salutations distinguées.
       </p>
 
       <p>Cordialement.</p>
@@ -194,7 +306,16 @@
 
     <section id="contact" class="page">
       <h2>Me contacter</h2>
-      <p>Vous pouvez m'écrire par e-mail :</p>
+
+      <p>
+        Pour me contacter, vous pouvez cliquer sur le bouton ci-dessous.
+        Il ouvrira votre application e-mail.
+      </p>
+
+      <p>
+        Je pourrai ainsi répondre à vos questions concernant mon portfolio
+        ou mes projets.
+      </p>
 
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
         Envoyer un e-mail
