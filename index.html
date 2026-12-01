@@ -10,45 +10,50 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #071526;
-      color: #f5f2e8;
+      color: white;
       line-height: 1.7;
+      background: linear-gradient(135deg, #04152b, #0b3156, #08294b);
     }
 
     header {
       text-align: center;
       padding: 85px 20px;
-      background: linear-gradient(135deg, #08294b, #0d4c7a);
-      border-bottom: 5px solid #d4af37;
+      background:
+        radial-gradient(circle at 20% 20%, #f6d365, transparent 20%),
+        radial-gradient(circle at 80% 10%, #5ee7ff, transparent 18%),
+        linear-gradient(135deg, #062d50, #0d5f8c, #d4af37);
     }
 
     h1 {
       margin: 0;
-      color: #f6d365;
-      font-size: 45px;
+      font-size: 46px;
+      color: #fff4c2;
+      text-shadow: 3px 3px #08294b;
     }
 
     nav {
       text-align: center;
       padding: 18px;
-      background: #0a2139;
-      border-bottom: 1px solid #d4af37;
+      background: #061d35;
+      border-bottom: 3px solid #d4af37;
     }
 
     nav button {
       margin: 6px;
-      padding: 10px 16px;
-      border: 1px solid #d4af37;
+      padding: 11px 16px;
+      border: 2px solid #f6d365;
       border-radius: 20px;
-      background: transparent;
-      color: #f6d365;
+      background: #0d5f8c;
+      color: white;
       font-size: 16px;
+      font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
       background: #d4af37;
-      color: #071526;
+      color: #061d35;
+      transform: scale(1.08);
     }
 
     .page {
@@ -56,10 +61,10 @@
       max-width: 950px;
       margin: 40px auto;
       padding: 35px;
-      background: #102f4c;
-      border: 1px solid #d4af37;
-      border-radius: 20px;
-      box-shadow: 0 10px 25px #00000066;
+      background: #08294bdd;
+      border: 2px solid #f6d365;
+      border-radius: 25px;
+      box-shadow: 0 0 25px #d4af37;
     }
 
     .active { display: block; }
@@ -67,10 +72,11 @@
     h2 {
       color: #f6d365;
       text-align: center;
-      font-size: 30px;
+      font-size: 32px;
+      text-shadow: 2px 2px #0d5f8c;
     }
 
-    h3 { color: #f8df89; }
+    h3 { color: #8eeeff; }
 
     .cartes {
       display: flex;
@@ -82,25 +88,32 @@
       flex: 1;
       min-width: 220px;
       padding: 22px;
-      background: #16466e;
-      border-left: 4px solid #d4af37;
-      border-radius: 14px;
+      background: linear-gradient(135deg, #0c4e78, #0d78a9);
+      border: 2px solid #f6d365;
+      border-radius: 18px;
+      transition: 0.3s;
+    }
+
+    .carte:hover {
+      transform: rotate(-1deg) scale(1.03);
+      background: linear-gradient(135deg, #0d78a9, #d4af37);
     }
 
     .liste {
       padding: 20px;
       margin: 18px 0;
-      background: #0a2139;
-      border-left: 5px solid #d4af37;
-      border-radius: 10px;
+      background: #0a3b61;
+      border-left: 6px solid #f6d365;
+      border-radius: 12px;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      border-radius: 12px;
+      border-radius: 25px;
       background: #d4af37;
-      color: #071526;
+      border: 2px solid #fff4c2;
+      color: #061d35;
       text-decoration: none;
       font-weight: bold;
     }
@@ -108,16 +121,15 @@
     footer {
       text-align: center;
       padding: 28px;
-      background: #0a2139;
-      border-top: 2px solid #d4af37;
-      color: #f6d365;
+      background: #061d35;
+      border-top: 3px solid #f6d365;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Bienvenue sur mon portfolio</h1>
+    <h1>Bienvenue sur mon portfolio ✨</h1>
     <p>Élève en 1ère CIEL</p>
   </header>
 
@@ -130,12 +142,8 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>À propos de moi</h2>
-
-      <p>
-        Je suis élève en première CIEL et je découvre le développement web.
-        Ce portfolio présente mon parcours, mes compétences et mes expériences.
-      </p>
+      <h2>Bienvenue !</h2>
+      <p>Je suis élève en première CIEL et je découvre le développement web.</p>
 
       <div class="cartes">
         <div class="carte">
@@ -156,7 +164,6 @@
       <h3>Objectif professionnel</h3>
       <div class="liste">
         <p>Recherche d'un stage de bac professionnel CIEL.</p>
-        <p>Cybersécurité, informatique et réseaux, électronique.</p>
       </div>
 
       <h3>Compétences</h3>
@@ -179,26 +186,19 @@
 
       <h3>Diplômes et certifications</h3>
       <div class="liste">
-        <p>• ASSR 1</p>
-        <p>• ASSR 2</p>
-        <p>• Pix</p>
+        <p>ASSR 1 · ASSR 2 · Pix</p>
       </div>
 
       <h3>Expériences</h3>
       <div class="liste">
         <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
         <p>Bénévolat : Association Madilo</p>
-         <p>Stage de seconde  : Francas Association</p>
+        <p>Stage de seconde : Association Francas</p>
       </div>
 
-      <h3>Langues</h3>
+      <h3>Langues et loisirs</h3>
       <div class="liste">
-        <p>Français : langue maternelle</p>
-        <p>Anglais : débutant</p>
-      </div>
-
-      <h3>Centres d'intérêt</h3>
-      <div class="liste">
+        <p>Français : langue maternelle · Anglais : débutant</p>
         <p>Jeux vidéo, cinéma, Basket, YouTube, réseaux sociaux et lecture.</p>
       </div>
     </section>
@@ -210,8 +210,6 @@
 
     <section id="contact" class="page">
       <h2>Me contacter</h2>
-      <p>Vous pouvez m'écrire par e-mail :</p>
-
       <a class="bouton" href="mailto:elidjacote7@gmail.com">
         Envoyer un e-mail
       </a>
