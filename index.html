@@ -10,40 +10,48 @@
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #071a2b;
-      color: #eafcff;
+      color: white;
       line-height: 1.7;
+      background: linear-gradient(135deg, #18002c, #37005f, #ff2f92);
     }
 
     header {
       text-align: center;
       padding: 85px 20px;
-      background: linear-gradient(135deg, #003a63, #00bcd4);
+      background:
+        radial-gradient(circle at 20% 20%, #ffcf4a, transparent 20%),
+        radial-gradient(circle at 80% 10%, #00e5ff, transparent 18%),
+        linear-gradient(135deg, #e6007e, #6521b8, #ff7b00);
     }
 
-    h1 { margin: 0; font-size: 45px; }
+    h1 {
+      margin: 0;
+      font-size: 46px;
+      text-shadow: 3px 3px #37005f;
+    }
 
     nav {
       text-align: center;
       padding: 18px;
-      background: #0b2a3d;
-      border-bottom: 1px solid #00a9c7;
+      background: #210037;
+      border-bottom: 3px solid #ffcf4a;
     }
 
     nav button {
       margin: 6px;
-      padding: 10px 15px;
-      border: 0;
-      border-radius: 10px;
-      background: transparent;
-      color: #c9f7ff;
+      padding: 11px 16px;
+      border: 2px solid #ffcf4a;
+      border-radius: 20px;
+      background: #e6007e;
+      color: white;
       font-size: 16px;
+      font-weight: bold;
       cursor: pointer;
     }
 
     nav button:hover {
-      background: #00a9c7;
-      color: white;
+      background: #ff7b00;
+      transform: scale(1.08);
     }
 
     .page {
@@ -51,21 +59,22 @@
       max-width: 950px;
       margin: 40px auto;
       padding: 35px;
-      background: #103b52;
-      border: 1px solid #176681;
-      border-radius: 20px;
-      box-shadow: 0 10px 25px #00000055;
+      background: #280044dd;
+      border: 2px solid #ff5ab2;
+      border-radius: 25px;
+      box-shadow: 0 0 25px #ff5ab2;
     }
 
     .active { display: block; }
 
     h2 {
-      color: #5ee7ff;
+      color: #ffcf4a;
       text-align: center;
-      font-size: 30px;
+      font-size: 32px;
+      text-shadow: 2px 2px #e6007e;
     }
 
-    h3 { color: #a7f3ff; }
+    h3 { color: #65f6ff; }
 
     .cartes {
       display: flex;
@@ -77,23 +86,30 @@
       flex: 1;
       min-width: 220px;
       padding: 22px;
-      background: #13536d;
-      border-radius: 16px;
+      background: linear-gradient(135deg, #5b128a, #e6007e);
+      border: 2px solid #ffcf4a;
+      border-radius: 18px;
+    }
+
+    .carte:hover {
+      transform: rotate(-1deg) scale(1.03);
+      background: linear-gradient(135deg, #e6007e, #ff7b00);
     }
 
     .liste {
       padding: 20px;
-      border-left: 4px solid #00bcd4;
-      background: #0b2a3d;
-      border-radius: 10px;
       margin: 18px 0;
+      background: #480076;
+      border-left: 6px solid #ffcf4a;
+      border-radius: 12px;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      border-radius: 12px;
-      background: #00a9c7;
+      border-radius: 25px;
+      background: #ff7b00;
+      border: 2px solid #ffcf4a;
       color: white;
       text-decoration: none;
       font-weight: bold;
@@ -102,15 +118,15 @@
     footer {
       text-align: center;
       padding: 28px;
-      background: #0b2a3d;
-      color: #c9f7ff;
+      background: #210037;
+      border-top: 3px solid #ffcf4a;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <h1>Bienvenue sur mon portfolio</h1>
+    <h1>Bienvenue sur mon portfolio ✨</h1>
     <p>Élève en 1ère CIEL</p>
   </header>
 
@@ -123,8 +139,7 @@
 
   <main>
     <section id="accueil" class="page active">
-      <h2>À propos de moi</h2>
-
+      <h2>Bienvenue !</h2>
       <p>
         Je suis élève en première CIEL et je découvre le développement web.
         Ce portfolio présente mon parcours, mes compétences et mes expériences.
@@ -132,12 +147,12 @@
 
       <div class="cartes">
         <div class="carte">
-          <h3>Formation</h3>
+          <h3>Ma formation</h3>
           <p>Première CIEL : cybersécurité, informatique et réseaux, électronique.</p>
         </div>
 
         <div class="carte">
-          <h3>Objectif</h3>
+          <h3>Mon objectif</h3>
           <p>Rechercher un stage de bac professionnel CIEL.</p>
         </div>
       </div>
@@ -149,10 +164,7 @@
       <h3>Objectif professionnel</h3>
       <div class="liste">
         <p>Recherche d'un stage de bac professionnel CIEL.</p>
-        <p>
-          CIEL signifie Cybersécurité, Informatique et réseaux,
-          Électronique.
-        </p>
+        <p>Cybersécurité, informatique et réseaux, électronique.</p>
       </div>
 
       <h3>Compétences</h3>
@@ -182,32 +194,20 @@
 
       <h3>Expériences</h3>
       <div class="liste">
-        <p><b>Stage d'observation :</b> Cinéma Mercure Elbeuf</p>
-        <p><b>Bénévolat :</b> Association Madilo</p>
-         <p><b>Stage de seconde  :</b> francas Association</p>
+        <p>Stage d'observation : Cinéma Mercure Elbeuf</p>
+        <p>Bénévolat : Association Madilo</p>
+        <p>Stage de seconde : Francas Asssociation </p>
+      </div>
 
       <h3>Langues</h3>
       <div class="liste">
-        <p>• Français : langue maternelle</p>
-        <p>• Anglais : débutant</p>
+        <p>Français : langue maternelle</p>
+        <p>Anglais : débutant</p>
       </div>
 
       <h3>Centres d'intérêt</h3>
-      <div class="cartes">
-        <div class="carte">
-          <h3>🎮 Loisirs numériques</h3>
-          <p>Jeux vidéo, YouTube et réseaux sociaux.</p>
-        </div>
-
-        <div class="carte">
-          <h3>🎬 Culture</h3>
-          <p>Cinéma et lecture.</p>
-        </div>
-
-        <div class="carte">
-          <h3>  Activité</h3>
-          <p>Basket.</p>
-        </div>
+      <div class="liste">
+        <p>Jeux vidéo, cinéma, Basket , YouTube, réseaux sociaux et lecture.</p>
       </div>
     </section>
 
@@ -243,5 +243,4 @@
   </script>
 </body>
 </html>
-
 
