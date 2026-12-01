@@ -5,73 +5,96 @@
   <title>Portfolio Elidja</title>
 
   <style>
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #f5f3ff;
-      color: #24213b;
+      background: #eaf7ff;
+      color: #16324f;
     }
 
     header {
       text-align: center;
-      padding: 70px 20px;
-      background: linear-gradient(135deg, #6d28d9, #db2777);
+      padding: 75px 20px;
       color: white;
+      background: linear-gradient(135deg, #2196f3, #00bcd4);
     }
 
-    h1 { font-size: 45px; margin-bottom: 10px; }
+    h1 {
+      font-size: 46px;
+      margin-bottom: 10px;
+    }
 
     nav {
-      background: #24213b;
-      text-align: center;
+      position: sticky;
+      top: 0;
       padding: 16px;
+      text-align: center;
+      background: #ffffff;
+      box-shadow: 0 2px 12px #16324f22;
     }
 
     nav a {
-      color: white;
+      margin: 10px;
+      color: #1976d2;
       text-decoration: none;
-      margin: 12px;
+      font-weight: bold;
     }
 
     section {
-      max-width: 800px;
+      max-width: 850px;
       margin: 35px auto;
       padding: 30px;
       background: white;
-      border-radius: 18px;
-      box-shadow: 0 8px 20px #00000018;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px #16324f18;
     }
 
-    h2 { color: #7c3aed; }
+    h2 {
+      color: #0288d1;
+      text-align: center;
+    }
 
     .cartes {
       display: flex;
-      gap: 15px;
+      gap: 18px;
       flex-wrap: wrap;
     }
 
     .carte {
       flex: 1;
-      min-width: 180px;
-      background: #f3e8ff;
-      padding: 20px;
-      border-radius: 14px;
+      min-width: 200px;
+      padding: 22px;
+      border-radius: 16px;
+      background: #e1f5fe;
+      transition: 0.3s;
+    }
+
+    .carte:hover {
+      transform: translateY(-8px);
+      background: #b3e5fc;
     }
 
     .bouton {
       display: inline-block;
-      padding: 13px 20px;
-      background: #7c3aed;
+      padding: 14px 22px;
+      border-radius: 12px;
+      background: #0288d1;
       color: white;
       text-decoration: none;
-      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .bouton:hover {
+      background: #01579b;
     }
 
     footer {
       text-align: center;
-      padding: 25px;
-      background: #24213b;
+      padding: 28px;
       color: white;
+      background: #16324f;
     }
   </style>
 </head>
@@ -110,38 +133,33 @@
 
       <div class="carte">
         <h3>Objectif</h3>
-        <p>Apprendre à créer de beaux sites web et développer mes compétences.</p>
+        <p>Apprendre à créer de beaux sites web.</p>
       </div>
 
       <div class="carte">
-        <h3>Expérience</h3>
-        <p>Premier projet : création de ce portfolio.</p>
+        <h3>Projet</h3>
+        <p>Création de mon portfolio personnel.</p>
       </div>
     </div>
   </section>
 
   <section id="lettre">
     <h2>Lettre de motivation</h2>
-
     <p>Madame, Monsieur,</p>
-
     <p>
       Je suis motivée pour apprendre et développer mes compétences
       en informatique et en création de sites web.
     </p>
-
     <p>
       Curieuse, sérieuse et prête à apprendre, je souhaite réaliser
       de nouveaux projets et acquérir de l’expérience.
     </p>
-
     <p>Cordialement,<br>Elidja</p>
   </section>
 
   <section id="contact">
     <h2>Me contacter</h2>
     <p>Vous pouvez m’écrire par e-mail :</p>
-
     <a class="bouton" href="mailto:elidjacote7@gmail.com">
       Envoyer un e-mail
     </a>
