@@ -79,12 +79,6 @@
       padding: 22px;
       background: #13536d;
       border-radius: 16px;
-      transition: 0.3s;
-    }
-
-    .carte:hover {
-      background: #176f8d;
-      transform: translateY(-5px);
     }
 
     .liste {
@@ -105,8 +99,6 @@
       font-weight: bold;
     }
 
-    .bouton:hover { background: #00cce8; }
-
     footer {
       text-align: center;
       padding: 28px;
@@ -119,13 +111,12 @@
 <body>
   <header>
     <h1>Bienvenue sur mon portfolio</h1>
-    <p>Élève en 1ère CIEL · Découverte du développement web</p>
+    <p>Élève en 1ère CIEL</p>
   </header>
 
   <nav>
     <button onclick="afficher('accueil')">Accueil</button>
     <button onclick="afficher('cv')">CV</button>
-    <button onclick="afficher('loisirs')">Loisirs</button>
     <button onclick="afficher('lettre')">Lettre</button>
     <button onclick="afficher('contact')">Contact</button>
   </nav>
@@ -133,29 +124,21 @@
   <main>
     <section id="accueil" class="page active">
       <h2>À propos de moi</h2>
+
       <p>
-        Bienvenue sur mon portfolio. Ce site présente mon parcours,
-        mes compétences, mes centres d'intérêt et mon objectif professionnel.
-      </p>
-      <p>
-        Je suis élève en première CIEL. Je découvre progressivement
-        l'informatique, les réseaux et la création de sites web.
+        Je suis élève en première CIEL et je découvre le développement web.
+        Ce portfolio présente mon parcours, mes compétences et mes expériences.
       </p>
 
       <div class="cartes">
         <div class="carte">
-          <h3>Ma formation</h3>
-          <p>Je suis en première CIEL, une filière tournée vers le numérique.</p>
+          <h3>Formation</h3>
+          <p>Première CIEL : cybersécurité, informatique et réseaux, électronique.</p>
         </div>
 
         <div class="carte">
-          <h3>Mon objectif</h3>
-          <p>Apprendre à créer des sites modernes et progresser en informatique.</p>
-        </div>
-
-        <div class="carte">
-          <h3>Mon projet</h3>
-          <p>Ce portfolio est l'un de mes premiers projets personnels.</p>
+          <h3>Objectif</h3>
+          <p>Rechercher un stage de bac professionnel CIEL.</p>
         </div>
       </div>
     </section>
@@ -163,89 +146,74 @@
     <section id="cv" class="page">
       <h2>Mon CV</h2>
 
-      <h3>Profil</h3>
-      <p>
-        Élève en première CIEL, curieuse et motivée. Je souhaite développer
-        mes compétences dans le domaine du numérique.
-      </p>
-
-      <h3>Formation</h3>
+      <h3>Objectif professionnel</h3>
       <div class="liste">
-        <p><b>Classe :</b> Première CIEL</p>
-        <p>Cybersécurité, informatique et réseaux, électronique.</p>
+        <p>Recherche d'un stage de bac professionnel CIEL.</p>
+        <p>
+          CIEL signifie Cybersécurité, Informatique et réseaux,
+          Électronique.
+        </p>
       </div>
 
       <h3>Compétences</h3>
       <div class="cartes">
         <div class="carte">
-          <h3>HTML</h3>
-          <p>Création de pages web avec des textes, titres, liens et boutons.</p>
-        </div>
-
-        <div class="carte">
-          <h3>CSS</h3>
-          <p>Création de couleurs, menus, cartes et styles pour les sites.</p>
-        </div>
-
-        <div class="carte">
           <h3>Informatique</h3>
-          <p>Découverte des outils numériques et des bases de l'informatique.</p>
+          <p>Utilisation des outils informatiques et découverte du développement web.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Analyse</h3>
+          <p>Capacité à analyser une situation et à trouver des solutions.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Organisation</h3>
+          <p>Gestion du temps et travail en équipe.</p>
         </div>
       </div>
 
-      <h3>Projet en cours</h3>
+      <h3>Diplômes et certifications</h3>
       <div class="liste">
-        <p>
-          Création de ce portfolio personnel avec HTML, CSS et JavaScript.
-        Il évoluera avec de nouveaux projets.
-        </p>
+        <p>• ASSR 1</p>
+        <p>• ASSR 2</p>
+        <p>• Pix</p>
       </div>
-    </section>
 
-    <section id="loisirs" class="page">
-      <h2>Mes loisirs</h2>
+      <h3>Expériences</h3>
+      <div class="liste">
+        <p><b>Stage d'observation :</b> Cinéma Mercure Elbeuf</p>
+        <p><b>Bénévolat :</b> Association Madilo</p>
+      </div>
 
+      <h3>Langues</h3>
+      <div class="liste">
+        <p>• Français : langue maternelle</p>
+        <p>• Anglais : débutant</p>
+      </div>
+
+      <h3>Centres d'intérêt</h3>
       <div class="cartes">
         <div class="carte">
-          <h3>🎮 Jouer</h3>
-          <p>J'aime jouer et découvrir de nouveaux jeux.</p>
+          <h3>🎮 Loisirs numériques</h3>
+          <p>Jeux vidéo, YouTube et réseaux sociaux.</p>
         </div>
 
         <div class="carte">
-          <h3>🌆 Sortir</h3>
-          <p>J'aime sortir et passer du temps avec mes proches.</p>
+          <h3>🎬 Culture</h3>
+          <p>Cinéma et lecture.</p>
         </div>
 
         <div class="carte">
-          <h3>🎬 Cinéma</h3>
-          <p>J'aime aller au cinéma et regarder des films.</p>
+          <h3>🏃 Activité</h3>
+          <p>Athlétisme.</p>
         </div>
-      </div>
-
-      <div class="liste">
-        <p>Ces loisirs me permettent de me détendre et de découvrir de nouvelles choses.</p>
       </div>
     </section>
 
     <section id="lettre" class="page">
       <h2>Lettre de motivation</h2>
-
-      <p>Madame, Monsieur,</p>
-
-      <p>
-        Actuellement élève en première CIEL, je souhaite développer
-        mes compétences dans le domaine de l'informatique et du numérique.
-      </p>
-
-      <p>
-        Curieuse, sérieuse et motivée, je découvre la création de sites web
-        et je souhaite réaliser de nouveaux projets.
-      </p>
-
-      <p>
-        Je vous prie d'agréer, Madame, Monsieur,
-        mes salutations distinguées.
-      </p>
+      <p>La lettre de motivation sera ajoutée ici prochainement.</p>
     </section>
 
     <section id="contact" class="page">
