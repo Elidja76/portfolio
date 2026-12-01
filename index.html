@@ -3,8 +3,6 @@
 <head>
   <title>Portfolio Elidja</title>
   <style>
-    * { box-sizing: border-box; }
-
     body {
       margin: 0;
       font-family: Arial, sans-serif;
@@ -14,83 +12,75 @@
     }
 
     header {
-      padding: 70px 20px;
+      padding: 60px 20px;
       background: linear-gradient(135deg, #7c3aed, #ec4899);
     }
 
-    img {
-      width: 150px;
-      height: 150px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 5px solid white;
-    }
-
-    h1 { font-size: 45px; margin-bottom: 10px; }
-    p { font-size: 18px; }
-
     section {
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 20px;
-    }
-
-    .cartes {
-      display: flex;
-      gap: 20px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .carte {
-      width: 230px;
-      padding: 25px;
-      border-radius: 18px;
+      max-width: 800px;
+      margin: 35px auto;
+      padding: 30px;
       background: #1d2030;
-      box-shadow: 0 10px 25px #00000055;
+      border-radius: 20px;
+      text-align: left;
     }
 
-    .carte h3 { color: #f472b6; }
+    h1, h2 { text-align: center; }
+    h2 { color: #f472b6; }
+
+    .bouton {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 22px;
+      border-radius: 10px;
+      color: white;
+      text-decoration: none;
+      background: #7c3aed;
+    }
 
     footer {
       padding: 25px;
       background: #171827;
-      color: #a9a9b5;
     }
   </style>
 </head>
 
 <body>
   <header>
-    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80">
     <h1>Bonjour, je suis Elidja</h1>
     <p>Débutante en développement web ✨</p>
   </header>
 
   <section>
-    <h2>Mon portfolio</h2>
-    <p>Bienvenue sur mon premier site internet.</p>
-
-    <div class="cartes">
-      <div class="carte">
-        <h3>HTML</h3>
-        <p>Je crée des pages web.</p>
-      </div>
-
-      <div class="carte">
-        <h3>CSS</h3>
-        <p>J’apprends à créer de beaux designs.</p>
-      </div>
-
-      <div class="carte">
-        <h3>Mes projets</h3>
-        <p>Bientôt ici !</p>
-      </div>
-    </div>
+    <h2>Mon CV</h2>
+    <p><b>Nom :</b> Elidja</p>
+    <p><b>Compétences :</b> HTML, CSS, informatique</p>
+    <p><b>Objectif :</b> Apprendre le développement web et créer de beaux sites.</p>
   </section>
 
-  <footer>
-    © 2026 Elidja — Mon portfolio
-  </footer>
+  <section>
+    <h2>Lettre de motivation</h2>
+    <p>Madame, Monsieur,</p>
+
+    <p>
+      Je suis motivée pour apprendre et développer mes compétences
+      en informatique et en création de sites web.
+    </p>
+
+    <p>
+      Sérieuse, curieuse et prête à apprendre, je souhaite acquérir
+      de l’expérience grâce à de nouveaux projets.
+    </p>
+
+    <p>Cordialement,<br>Elidja</p>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Contact</h2>
+    <a class="bouton" href="mailto:tonemail@example.com">M’écrire</a>
+    <a class="bouton" href="https://github.com/Elidja76">Mon GitHub</a>
+  </section>
+
+  <footer>© 2026 Elidja — Mon portfolio</footer>
 </body>
 </html>
