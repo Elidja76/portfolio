@@ -7,17 +7,15 @@
 
   <style>
     :root {
-      --fond: #0c0818;
-      --violet: #8b5cf6;
-      --rose: #ff4fd8;
-      --bleu: #47d7ff;
-      --texte: #f7f4ff;
-      --gris: #c3bdd1;
+      --fond: #070914;
+      --violet: #a855f7;
+      --bleu: #38bdf8;
+      --blanc: #ffffff;
+      --texte: #f5f7ff;
+      --gris: #b7c1d6;
     }
 
     * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -26,8 +24,8 @@
       color: var(--texte);
       line-height: 1.7;
       background:
-        radial-gradient(circle at 15% 5%, #50276f 0, transparent 26%),
-        radial-gradient(circle at 85% 20%, #123e6a 0, transparent 28%),
+        radial-gradient(circle at 15% 5%, #3b1b62 0, transparent 26%),
+        radial-gradient(circle at 85% 20%, #103c6b 0, transparent 28%),
         var(--fond);
     }
 
@@ -49,14 +47,14 @@
       animation: flotter 8s linear infinite;
     }
 
-    .particles span:nth-child(1) { left: 8%; top: 15%; animation-delay: 0s; }
-    .particles span:nth-child(2) { left: 20%; top: 75%; animation-delay: 2s; background: var(--rose); }
+    .particles span:nth-child(1) { left: 8%; top: 15%; }
+    .particles span:nth-child(2) { left: 20%; top: 75%; background: var(--violet); animation-delay: 2s; }
     .particles span:nth-child(3) { left: 35%; top: 30%; animation-delay: 4s; }
-    .particles span:nth-child(4) { left: 50%; top: 80%; animation-delay: 1s; background: var(--rose); }
+    .particles span:nth-child(4) { left: 50%; top: 80%; background: var(--violet); animation-delay: 1s; }
     .particles span:nth-child(5) { left: 68%; top: 20%; animation-delay: 3s; }
-    .particles span:nth-child(6) { left: 85%; top: 70%; animation-delay: 5s; background: var(--rose); }
+    .particles span:nth-child(6) { left: 85%; top: 70%; background: var(--violet); animation-delay: 5s; }
     .particles span:nth-child(7) { left: 92%; top: 35%; animation-delay: 2s; }
-    .particles span:nth-child(8) { left: 42%; top: 10%; animation-delay: 6s; background: var(--rose); }
+    .particles span:nth-child(8) { left: 42%; top: 10%; background: var(--violet); animation-delay: 6s; }
 
     @keyframes flotter {
       0% { transform: translateY(0) scale(0.7); opacity: 0.3; }
@@ -82,16 +80,17 @@
       color: var(--bleu);
       font-size: 13px;
       letter-spacing: 1px;
-      background: #47d7ff0d;
+      background: #38bdf80d;
     }
 
     h1 {
       margin: 20px 0 8px;
       max-width: 800px;
+      color: var(--blanc);
       font-size: clamp(45px, 7vw, 78px);
       line-height: 1.05;
       letter-spacing: -3px;
-      text-shadow: 0 0 20px #ff4fd877;
+      text-shadow: 0 0 20px #a855f799;
       animation: entree 1s ease;
     }
 
@@ -115,9 +114,6 @@
     }
 
     .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
       margin-top: 28px;
     }
 
@@ -127,7 +123,7 @@
       z-index: 3;
       padding: 15px;
       text-align: center;
-      background: #0c0818dd;
+      background: #070914dd;
       border-top: 1px solid #ffffff18;
       border-bottom: 1px solid #ffffff18;
       backdrop-filter: blur(15px);
@@ -146,10 +142,10 @@
     }
 
     nav button:hover {
-      color: white;
-      border-color: var(--rose);
-      background: #ff4fd822;
-      box-shadow: 0 0 16px #ff4fd877;
+      color: var(--blanc);
+      border-color: var(--violet);
+      background: #a855f722;
+      box-shadow: 0 0 16px #a855f799;
     }
 
     main {
@@ -187,8 +183,8 @@
       width: 80px;
       height: 3px;
       margin: 16px 0 35px;
-      background: linear-gradient(90deg, var(--rose), var(--bleu));
-      box-shadow: 0 0 14px var(--rose);
+      background: linear-gradient(90deg, var(--violet), var(--bleu));
+      box-shadow: 0 0 14px var(--violet);
     }
 
     .intro {
@@ -207,32 +203,31 @@
     .carte {
       min-height: 190px;
       padding: 24px;
-      background: linear-gradient(145deg, #211631bb, #12101fbb);
+      background: linear-gradient(145deg, #1d1730bb, #101522bb);
       border: 1px solid #ffffff16;
       border-radius: 18px;
       transition: 0.35s;
-      transform-style: preserve-3d;
     }
 
     .carte:hover {
       transform: perspective(800px) rotateX(5deg) rotateY(-5deg) translateY(-8px);
       border-color: var(--bleu);
-      box-shadow: 0 0 28px #47d7ff44;
+      box-shadow: 0 0 28px #38bdf855;
     }
 
     .numero {
-      color: var(--rose);
+      color: var(--violet);
       font-size: 12px;
       letter-spacing: 1px;
     }
 
     .icone {
-      font-size: 28px;
       display: block;
       margin-bottom: 8px;
+      font-size: 28px;
     }
 
-    h2 { color: white; }
+    h2 { color: var(--blanc); }
 
     h3 {
       margin-top: 35px;
@@ -245,57 +240,23 @@
       font-size: 22px;
     }
 
-    .bloc {
-      margin: 16px 0;
-      padding: 22px;
-      color: #e4dff0;
-      background: #ffffff0d;
-      border-left: 3px solid var(--rose);
-      border-radius: 0 12px 12px 0;
-    }
-
-    .competences {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 15px 0;
-    }
-
-    .tag {
-      padding: 8px 12px;
-      color: #f0e9ff;
-      background: #ffffff0d;
-      border: 1px solid #8b5cf677;
-      border-radius: 30px;
-    }
-
     .lettre {
       max-width: 820px;
       padding: 35px;
       background: #ffffff0d;
       border: 1px solid #ffffff1b;
       border-radius: 18px;
-      color: #e7e1f1;
-    }
-
-    .contact {
-      max-width: 650px;
-      padding: 42px;
-      text-align: center;
-      background: linear-gradient(135deg, #3e1a58, #123f66);
-      border: 1px solid var(--bleu);
-      border-radius: 18px;
-      box-shadow: 0 0 30px #47d7ff22;
+      color: #e7eaff;
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      color: white;
+      color: var(--blanc);
       border: 0;
       border-radius: 9px;
-      background: linear-gradient(90deg, var(--rose), var(--violet));
-      box-shadow: 0 0 20px #ff4fd888;
+      background: linear-gradient(90deg, var(--violet), var(--bleu));
+      box-shadow: 0 0 20px #a855f799;
       text-decoration: none;
       font-weight: bold;
       cursor: pointer;
@@ -304,31 +265,12 @@
 
     .bouton:hover {
       transform: scale(1.05);
-      background: linear-gradient(90deg, var(--violet), var(--bleu));
-    }
-
-    .bouton-secondaire {
-      display: inline-block;
-      padding: 14px 22px;
-      color: var(--bleu);
-      border: 1px solid var(--bleu);
-      border-radius: 9px;
-      background: transparent;
-      text-decoration: none;
-      font-weight: bold;
-      cursor: pointer;
-      transition: 0.25s;
-    }
-
-    .bouton-secondaire:hover {
-      color: #0c0818;
-      background: var(--bleu);
-      box-shadow: 0 0 20px #47d7ff88;
+      background: linear-gradient(90deg, var(--bleu), var(--violet));
     }
 
     footer {
       padding: 32px 20px;
-      color: #928ca1;
+      color: #929ab0;
       text-align: center;
       border-top: 1px solid #ffffff12;
     }
@@ -349,22 +291,22 @@
   <header>
     <div class="badge">PORTFOLIO · 2026</div>
     <h1>Bonjour,<br>je suis Elidja.</h1>
+
     <p class="sous-titre">
       Élève en première CIEL, en découverte de l'informatique,
       des réseaux et du développement web.
     </p>
 
     <div class="actions">
-      <button class="bouton" onclick="afficher('cv')">Voir mon CV</button>
-      <button class="bouton-secondaire" onclick="afficher('contact')">Me contacter</button>
+      <button class="bouton" onclick="afficher('lettre')">
+        Lire ma lettre
+      </button>
     </div>
   </header>
 
   <nav>
     <button onclick="afficher('accueil')">Accueil</button>
-    <button onclick="afficher('cv')">CV</button>
     <button onclick="afficher('lettre')">Lettre</button>
-    <button onclick="afficher('contact')">Contact</button>
   </nav>
 
   <main>
@@ -378,8 +320,8 @@
         Je suis Elidja, élève en première Bac professionnel CIEL
         (Cybersécurité, Informatique et Réseaux, Électronique).
         Je m'intéresse à l'informatique, au développement web et aux nouvelles technologies.
-        Sur ce site, vous pourrez découvrir mon parcours, mes compétences,
-        mes expériences et ma lettre de motivation.
+        Sur ce site, vous pourrez découvrir mon parcours, mes qualités
+        et ma lettre de motivation.
       </p>
 
       <div class="grille">
@@ -394,7 +336,7 @@
           <span class="icone">🎯</span>
           <div class="numero">02 / OBJECTIF</div>
           <h2>Stage professionnel</h2>
-          <p>Recherche d'un stage de bac professionnel CIEL.</p>
+          <p>Découvrir le monde du travail et progresser dans le numérique.</p>
         </article>
 
         <article class="carte">
@@ -425,57 +367,6 @@
           <h2>Curieuse</h2>
           <p>J'aime apprendre et découvrir de nouvelles choses.</p>
         </article>
-      </div>
-    </section>
-
-    <section id="cv" class="page">
-      <div class="badge">Parcours</div>
-      <h2 class="titre-page">Mon CV</h2>
-      <div class="ligne"></div>
-
-      <h3>Objectif professionnel</h3>
-      <div class="bloc">Recherche d'un stage de bac professionnel CIEL.</div>
-
-      <h3>Compétences</h3>
-      <div class="competences">
-        <span class="tag">Informatique</span>
-        <span class="tag">Analyse</span>
-        <span class="tag">Gestion du temps</span>
-        <span class="tag">Travail en équipe</span>
-        <span class="tag">Développement web</span>
-      </div>
-
-      <h3>Diplômes et certifications</h3>
-      <div class="bloc">ASSR 1 · ASSR 2 · Pix</div>
-
-      <h3>Expériences</h3>
-      <div class="grille">
-        <article class="carte">
-          <span class="icone">🎬</span>
-          <div class="numero">EXPÉRIENCE 01</div>
-          <h2>Stage d'observation</h2>
-          <p>Cinéma Mercure Elbeuf</p>
-        </article>
-
-        <article class="carte">
-          <span class="icone">🤝</span>
-          <div class="numero">EXPÉRIENCE 02</div>
-          <h2>Bénévolat</h2>
-          <p>Association Madilo</p>
-        </article>
-
-        <article class="carte">
-          <span class="icone">🌟</span>
-          <div class="numero">EXPÉRIENCE 03</div>
-          <h2>Stage</h2>
-          <p>Association Les Francas</p>
-        </article>
-      </div>
-
-      <h3>Langues et loisirs</h3>
-      <div class="bloc">
-        <p>Français : langue maternelle · Anglais : débutant</p>
-        <p>Jeux vidéo, cinéma, Musique, YouTube, réseaux sociaux et lecture.</p>
       </div>
     </section>
 
@@ -513,21 +404,6 @@
           Madame, Monsieur, mes salutations distinguées.
         </p>
       </article>
-    </section>
-
-    <section id="contact" class="page">
-      <div class="badge">Contact</div>
-      <h2 class="titre-page">Me contacter</h2>
-      <div class="ligne"></div>
-
-      <div class="contact">
-        <h2>Une question ?</h2>
-        <p>Vous pouvez m'envoyer un e-mail directement.</p>
-
-        <a class="bouton" href="mailto:elidjacote7@gmail.com">
-          Envoyer un e-mail
-        </a>
-      </div>
     </section>
   </main>
 
