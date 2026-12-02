@@ -1,48 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cinema nom="Ciné Étoile">
-  <adresse>Rouen</adresse>
+
+<cinema id="cine-lumiere">
+  <informations>
+    <nom>Cinéma Lumière</nom>
+    <slogan>Le grand écran près de chez vous</slogan>
+
+    <adresse>
+      <rue>12 rue des Arts</rue>
+      <codePostal>76000</codePostal>
+      <ville>Rouen</ville>
+      <pays>France</pays>
+    </adresse>
+
+    <contact>
+      <telephone>02 35 00 00 00</telephone>
+      <email>contact@cinema-lumiere.fr</email>
+    </contact>
+
+    <horaires>
+      <jour nom="Lundi">Fermé</jour>
+      <jour nom="Mardi">13:30 - 22:30</jour>
+      <jour nom="Mercredi">10:00 - 22:30</jour>
+      <jour nom="Jeudi">13:30 - 22:30</jour>
+      <jour nom="Vendredi">13:30 - 23:30</jour>
+      <jour nom="Samedi">10:00 - 23:30</jour>
+      <jour nom="Dimanche">10:00 - 22:30</jour>
+    </horaires>
+  </informations>
+
+  <salles>
+    <salle id="salle1">
+      <nom>Salle 1</nom>
+      <capacite>180</capacite>
+      <equipement>Projection 4K</equipement>
+      <equipement>Son Dolby Atmos</equipement>
+    </salle>
+
+    <salle id="salle2">
+      <nom>Salle 2</nom>
+      <capacite>95</capacite>
+      <equipement>Projection numérique</equipement>
+      <equipement>Son 7.1</equipement>
+    </salle>
+
+    <salle id="salle3">
+      <nom>Salle 3</nom>
+      <capacite>60</capacite>
+      <equipement>Projection 3D</equipement>
+      <equipement>Accès PMR</equipement>
+    </salle>
+  </salles>
 
   <films>
-    <film id="1">
-      <titre>Avatar : La Voie de l'eau</titre>
-      <genre>Science-fiction</genre>
-      <duree>3h12</duree>
-      <age>Tout public</age>
-      <seances>
-        <seance>14:00</seance>
-        <seance>17:30</seance>
-        <seance>20:45</seance>
-      </seances>
-    </film>
-
-    <film id="2">
-      <titre>Le Royaume des étoiles</titre>
+    <film id="film001">
+      <titre>Les Aventuriers du Temps</titre>
       <genre>Aventure</genre>
-      <duree>1h55</duree>
-      <age>Tout public</age>
+      <duree>2h05</duree>
+      <classification>Tout public</classification>
+      <langue>Version française</langue>
+      <realisateur>Camille Martin</realisateur>
+      <resume>
+        Une bande d'amis découvre une mystérieuse montre capable
+        de les envoyer dans différentes époques.
+      </resume>
       <seances>
-        <seance>13:45</seance>
-        <seance>16:15</seance>
-        <seance>19:00</seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>14:00</heure>
+          <salle>Salle 1</salle>
+          <format>2D</format>
+          <placesDisponibles>112</placesDisponibles>
+        </seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>17:15</heure>
+          <salle>Salle 1</salle>
+          <format>2D</format>
+          <placesDisponibles>86</placesDisponibles>
+        </seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>20:30</heure>
+          <salle>Salle 1</salle>
+          <format>2D</format>
+          <placesDisponibles>75</placesDisponibles>
+        </seance>
       </seances>
     </film>
 
-    <film id="3">
-      <titre>Mission Mystère</titre>
-      <genre>Action</genre>
-      <duree>2h05</duree>
-      <age>À partir de 12 ans</age>
+    <film id="film002">
+      <titre>Mission Océan</titre>
+      <genre>Documentaire</genre>
+      <duree>1h35</duree>
+      <classification>Tout public</classification>
+      <langue>Version française</langue>
+      <realisateur>Sarah Dubois</realisateur>
+      <resume>
+        Un voyage spectaculaire au cœur des océans pour comprendre
+        la richesse et la fragilité de la vie marine.
+      </resume>
       <seances>
-        <seance>15:00</seance>
-        <seance>18:30</seance>
-        <seance>21:15</seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>13:45</heure>
+          <salle>Salle 2</salle>
+          <format>2D</format>
+          <placesDisponibles>50</placesDisponibles>
+        </seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>18:00</heure>
+          <salle>Salle 2</salle>
+          <format>2D</format>
+          <placesDisponibles>62</placesDisponibles>
+        </seance>
+      </seances>
+    </film>
+
+    <film id="film003">
+      <titre>Éclipse Noire</titre>
+      <genre>Thriller</genre>
+      <duree>1h52</duree>
+      <classification>Interdit aux moins de 12 ans</classification>
+      <langue>Version originale sous-titrée</langue>
+      <realisateur>Julien Bernard</realisateur>
+      <resume>
+        Lors d'une éclipse totale, une enquêtrice tente de résoudre
+        la disparition mystérieuse d'une scientifique.
+      </resume>
+      <seances>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>16:30</heure>
+          <salle>Salle 3</salle>
+          <format>2D</format>
+          <placesDisponibles>32</placesDisponibles>
+        </seance>
+        <seance>
+          <date>2026-12-03</date>
+          <heure>21:00</heure>
+          <salle>Salle 3</salle>
+          <format>2D</format>
+          <placesDisponibles>28</placesDisponibles>
+        </seance>
       </seances>
     </film>
   </films>
 
   <tarifs>
-    <tarif type="Plein tarif">10 €</tarif>
-    <tarif type="Étudiant">7 €</tarif>
-    <tarif type="Moins de 12 ans">5 €</tarif>
+    <tarif id="plein">
+      <nom>Plein tarif</nom>
+      <prix devise="EUR">11.50</prix>
+    </tarif>
+
+    <tarif id="reduit">
+      <nom>Étudiant et demandeur d'emploi</nom>
+      <prix devise="EUR">8.50</prix>
+    </tarif>
+
+    <tarif id="enfant">
+      <nom>Moins de 12 ans</nom>
+      <prix devise="EUR">6.00</prix>
+    </tarif>
+
+    <tarif id="3d">
+      <nom>Supplément 3D</nom>
+      <prix devise="EUR">2.00</prix>
+    </tarif>
   </tarifs>
+
+  <services>
+    <service>Réservation en ligne</service>
+    <service>Accès personnes à mobilité réduite</service>
+    <service>Confiserie</service>
+    <service>Boissons chaudes et froides</service>
+    <service>Parking à proximité</service>
+  </services>
+
+  <evenements>
+    <evenement>
+      <titre>Avant-première</titre>
+      <date>2026-12-12</date>
+      <heure>20:00</heure>
+      <description>Rencontre avec l'équipe du film après la projection.</description>
+    </evenement>
+
+    <evenement>
+      <titre>Ciné-goûter</titre>
+      <date>2026-12-17</date>
+      <heure>14:30</heure>
+      <description>Projection jeune public suivie d'un goûter.</description>
+    </evenement>
+  </evenements>
 </cinema>
