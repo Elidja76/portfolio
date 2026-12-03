@@ -7,12 +7,12 @@
 
   <style>
     :root {
-      --fond: #07101f;
-      --cyan: #66e6ff;
-      --violet: #a78bfa;
-      --rose: #ff7bd5;
-      --blanc: #f7fbff;
-      --gris: #c5d0df;
+      --fond: #070718;
+      --bleu: #48d8ff;
+      --violet: #9c5cff;
+      --rose: #ff4ba6;
+      --blanc: #f8f8ff;
+      --gris: #c1c5db;
     }
 
     * { box-sizing: border-box; }
@@ -23,68 +23,94 @@
       font-family: Arial, sans-serif;
       color: var(--blanc);
       line-height: 1.7;
-      background: var(--fond);
+      background:
+        radial-gradient(circle at 20% 5%, #34206e 0, transparent 26%),
+        radial-gradient(circle at 85% 20%, #5d174f 0, transparent 25%),
+        linear-gradient(180deg, #09051b, #07152b 70%, #09051b);
     }
 
-    .aurore {
+    .ville {
       position: fixed;
-      z-index: -2;
+      z-index: -1;
       inset: 0;
       overflow: hidden;
-      background: #07101f;
+      pointer-events: none;
     }
 
     .lumiere {
       position: absolute;
-      width: 55vw;
-      height: 55vw;
+      width: 50vw;
+      height: 50vw;
       border-radius: 50%;
-      filter: blur(80px);
-      opacity: 0.45;
-      animation: bouger 12s ease-in-out infinite alternate;
+      filter: blur(90px);
+      opacity: 0.4;
     }
 
     .lumiere1 {
       top: -25vw;
-      left: -15vw;
-      background: #5d4cff;
+      left: -20vw;
+      background: var(--violet);
     }
 
     .lumiere2 {
       top: 20vh;
       right: -25vw;
-      background: #12c8df;
-      animation-delay: -4s;
+      background: var(--rose);
     }
 
     .lumiere3 {
       bottom: -30vw;
-      left: 20vw;
-      background: #df3ebd;
-      animation-delay: -8s;
-    }
-
-    @keyframes bouger {
-      from { transform: translate(0, 0) scale(1); }
-      to { transform: translate(10vw, 8vh) scale(1.2); }
+      left: 30vw;
+      background: var(--bleu);
     }
 
     .etoiles {
-      position: fixed;
-      z-index: -1;
+      position: absolute;
       inset: 0;
       background-image:
-        radial-gradient(circle, #ffffffaa 1px, transparent 1px),
-        radial-gradient(circle, #66e6ffaa 1px, transparent 1px);
-      background-size: 80px 80px, 130px 130px;
-      background-position: 0 0, 30px 50px;
-      opacity: 0.35;
-      pointer-events: none;
+        radial-gradient(circle, #ffffff 1px, transparent 1px),
+        radial-gradient(circle, #48d8ff 1px, transparent 1px);
+      background-size: 90px 90px, 140px 140px;
+      background-position: 0 0, 40px 50px;
+      opacity: 0.45;
+    }
+
+    .buildings {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 230px;
+      opacity: 0.65;
+      background:
+        linear-gradient(90deg,
+          #080a23 0 7%, transparent 7% 9%,
+          #10133a 9% 17%, transparent 17% 19%,
+          #090c29 19% 28%, transparent 28% 30%,
+          #15103a 30% 39%, transparent 39% 42%,
+          #0a1634 42% 52%, transparent 52% 54%,
+          #1a1040 54% 64%, transparent 64% 67%,
+          #07172e 67% 77%, transparent 77% 79%,
+          #17113a 79% 90%, transparent 90% 92%,
+          #0a1230 92% 100%);
+      box-shadow: 0 -12px 35px #48d8ff22;
+    }
+
+    .buildings::before {
+      content: "";
+      position: absolute;
+      inset: 25px 0 0;
+      background:
+        repeating-linear-gradient(90deg,
+          transparent 0 22px, #48d8ff88 22px 25px, transparent 25px 45px),
+        repeating-linear-gradient(0deg,
+          transparent 0 24px, #ff4ba666 24px 27px, transparent 27px 48px);
+      opacity: 0.4;
     }
 
     header {
       max-width: 1150px;
-      min-height: 500px;
+      min-height: 520px;
       margin: auto;
       padding: 120px 55px 70px;
       display: flex;
@@ -95,11 +121,11 @@
     .badge {
       width: max-content;
       padding: 7px 13px;
-      border: 1px solid #ffffff55;
+      border: 1px solid var(--bleu);
       border-radius: 30px;
-      color: var(--cyan);
-      background: #ffffff12;
-      backdrop-filter: blur(10px);
+      color: var(--bleu);
+      background: #48d8ff16;
+      box-shadow: 0 0 16px #48d8ff55;
       font-size: 13px;
       letter-spacing: 1px;
     }
@@ -110,8 +136,20 @@
       font-size: clamp(45px, 7vw, 78px);
       line-height: 1.05;
       letter-spacing: -3px;
-      text-shadow: 0 0 25px #66e6ff88;
-      animation: apparition 1s ease;
+      text-shadow: 0 0 20px #ff4ba688;
+      animation: entree 1s ease;
+    }
+
+    @keyframes entree {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     .sous-titre {
@@ -134,10 +172,10 @@
       z-index: 3;
       padding: 15px;
       text-align: center;
-      background: #07101f99;
+      background: #070718dd;
       border-top: 1px solid #ffffff22;
       border-bottom: 1px solid #ffffff22;
-      backdrop-filter: blur(18px);
+      backdrop-filter: blur(15px);
     }
 
     nav button {
@@ -146,16 +184,16 @@
       color: var(--blanc);
       border: 1px solid #ffffff33;
       border-radius: 9px;
-      background: #ffffff12;
+      background: #ffffff10;
       font-size: 15px;
       cursor: pointer;
       transition: 0.25s;
     }
 
     nav button:hover {
-      border-color: var(--cyan);
-      background: #66e6ff22;
-      box-shadow: 0 0 18px #66e6ff77;
+      border-color: var(--rose);
+      background: #ff4ba622;
+      box-shadow: 0 0 16px #ff4ba677;
     }
 
     main {
@@ -190,11 +228,11 @@
     }
 
     .ligne {
-      width: 85px;
+      width: 90px;
       height: 3px;
       margin: 16px 0 35px;
-      background: linear-gradient(90deg, var(--violet), var(--cyan), var(--rose));
-      box-shadow: 0 0 18px var(--cyan);
+      background: linear-gradient(90deg, var(--rose), var(--violet), var(--bleu));
+      box-shadow: 0 0 16px var(--rose);
     }
 
     .intro {
@@ -213,18 +251,18 @@
     .carte {
       min-height: 190px;
       padding: 24px;
-      background: #ffffff13;
-      border: 1px solid #ffffff28;
+      background: linear-gradient(145deg, #24183dbb, #111a36bb);
+      border: 1px solid #ffffff26;
       border-radius: 18px;
       box-shadow: inset 0 1px #ffffff22;
-      backdrop-filter: blur(16px);
+      backdrop-filter: blur(14px);
       transition: 0.35s;
     }
 
     .carte:hover {
       transform: perspective(800px) rotateX(5deg) rotateY(-5deg) translateY(-8px);
-      border-color: var(--cyan);
-      box-shadow: 0 0 28px #66e6ff44;
+      border-color: var(--bleu);
+      box-shadow: 0 0 28px #48d8ff55;
     }
 
     .numero {
@@ -233,17 +271,31 @@
       letter-spacing: 1px;
     }
 
-    .icone {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 28px;
+    .marque {
+      display: inline-block;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 12px;
+      border: 2px solid var(--bleu);
+      border-radius: 7px;
+      box-shadow: 0 0 14px #48d8ff77;
+    }
+
+    .marque.violet {
+      border-color: var(--violet);
+      box-shadow: 0 0 14px #9c5cff77;
+    }
+
+    .marque.rose {
+      border-color: var(--rose);
+      box-shadow: 0 0 14px #ff4ba677;
     }
 
     h2 { color: var(--blanc); }
 
     h3 {
       margin-top: 35px;
-      color: var(--cyan);
+      color: var(--bleu);
       font-size: 18px;
     }
 
@@ -255,7 +307,7 @@
     .bloc {
       margin: 16px 0;
       padding: 22px;
-      color: #edf4ff;
+      color: #eef0ff;
       background: #ffffff12;
       border-left: 3px solid var(--violet);
       border-radius: 0 12px 12px 0;
@@ -280,32 +332,32 @@
     .lettre {
       max-width: 820px;
       padding: 35px;
-      background: #ffffff13;
+      background: #ffffff12;
       border: 1px solid #ffffff28;
       border-radius: 18px;
-      color: #edf4ff;
-      backdrop-filter: blur(16px);
+      color: #edf0ff;
+      backdrop-filter: blur(14px);
     }
 
     .contact {
       max-width: 650px;
       padding: 42px;
       text-align: center;
-      background: #ffffff14;
-      border: 1px solid var(--cyan);
+      background: linear-gradient(135deg, #361b59bb, #102d58bb);
+      border: 1px solid var(--bleu);
       border-radius: 18px;
-      box-shadow: 0 0 35px #66e6ff33;
+      box-shadow: 0 0 35px #48d8ff33;
       backdrop-filter: blur(16px);
     }
 
     .bouton {
       display: inline-block;
       padding: 14px 22px;
-      color: #07101f;
+      color: white;
       border: 0;
       border-radius: 9px;
-      background: linear-gradient(90deg, var(--cyan), var(--violet));
-      box-shadow: 0 0 22px #66e6ff88;
+      background: linear-gradient(90deg, var(--rose), var(--violet));
+      box-shadow: 0 0 20px #ff4ba688;
       text-decoration: none;
       font-weight: bold;
       cursor: pointer;
@@ -314,14 +366,14 @@
 
     .bouton:hover {
       transform: scale(1.05);
-      background: linear-gradient(90deg, var(--rose), var(--violet));
+      background: linear-gradient(90deg, var(--violet), var(--bleu));
     }
 
     .bouton-secondaire {
       display: inline-block;
       padding: 14px 22px;
       color: var(--blanc);
-      border: 1px solid var(--cyan);
+      border: 1px solid var(--bleu);
       border-radius: 9px;
       background: #ffffff12;
       text-decoration: none;
@@ -332,13 +384,13 @@
 
     .bouton-secondaire:hover {
       color: #07101f;
-      background: var(--cyan);
-      box-shadow: 0 0 22px #66e6ff88;
+      background: var(--bleu);
+      box-shadow: 0 0 22px #48d8ff88;
     }
 
     footer {
       padding: 32px 20px;
-      color: #b7c1d6;
+      color: #b7b7cc;
       text-align: center;
       border-top: 1px solid #ffffff22;
     }
@@ -351,16 +403,17 @@
 </head>
 
 <body>
-  <div class="aurore">
+  <div class="ville">
     <div class="lumiere lumiere1"></div>
     <div class="lumiere lumiere2"></div>
     <div class="lumiere lumiere3"></div>
+    <div class="etoiles"></div>
+    <div class="buildings"></div>
   </div>
-
-  <div class="etoiles"></div>
 
   <header>
     <div class="badge">PORTFOLIO · 2026</div>
+
     <h1>Bonjour,<br>je suis Elidja.</h1>
 
     <p class="sous-titre">
@@ -403,21 +456,21 @@
 
       <div class="grille">
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque"></span>
           <div class="numero">01 / FORMATION</div>
           <h2>Première CIEL</h2>
           <p>Cybersécurité, informatique et réseaux, électronique.</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque violet"></span>
           <div class="numero">02 / OBJECTIF</div>
           <h2>Stage professionnel</h2>
           <p>Découvrir le monde du travail et progresser dans le numérique.</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque rose"></span>
           <div class="numero">03 / PROJET</div>
           <h2>Portfolio web</h2>
           <p>Création de ce site avec HTML, CSS et JavaScript.</p>
@@ -428,19 +481,19 @@
 
       <div class="grille">
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque"></span>
           <h2>Sérieuse</h2>
           <p>Je suis attentive et investie dans mon travail.</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque violet"></span>
           <h2>Ponctuelle</h2>
           <p>Je respecte les horaires et les consignes.</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque rose"></span>
           <h2>Curieuse</h2>
           <p>J'aime apprendre et découvrir de nouvelles choses.</p>
         </article>
@@ -468,23 +521,24 @@
       <div class="bloc">ASSR 1 · ASSR 2 · Pix</div>
 
       <h3>Expériences</h3>
+
       <div class="grille">
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque"></span>
           <div class="numero">EXPÉRIENCE 01</div>
           <h2>Stage d'observation</h2>
           <p>Cinéma Mercure Elbeuf</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque violet"></span>
           <div class="numero">EXPÉRIENCE 02</div>
           <h2>Bénévolat</h2>
           <p>Association Madilo</p>
         </article>
 
         <article class="carte">
-          <span class="icone"></span>
+          <span class="marque rose"></span>
           <div class="numero">EXPÉRIENCE 03</div>
           <h2>Stage</h2>
           <p>Association Les Francas</p>
